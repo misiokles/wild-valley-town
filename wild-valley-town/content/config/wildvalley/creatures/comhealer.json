@@ -3,8 +3,8 @@
 	{
 		"name" :
 		{
-			"singular" : "Healer",
-			"plural" : "Healers"
+			"singular" : "治愈师",
+			"plural" : "治愈师"
 		},
 		"level" : 0,
 		"special" : true,

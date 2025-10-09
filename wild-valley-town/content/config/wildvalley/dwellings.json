@@ -2,7 +2,7 @@
 	"core:creatureGeneratorCommon" : {
 		"types" : {
 			"fsSavageVillage" : {
-				"name" : "Greenhouse",
+				"name" : "温室虫屋",
 				"creatures" : [[ "fs_pygmy" ]],
 				"templates" : {
 					"default" : {
@@ -12,7 +12,7 @@
 				}
 			},
 			"fs_paradise" : {
-				"name" : "Spring Creek",
+				"name" : "清泉溪流",
 				"creatures" : [[ "fs_birdStalker" ]],
 				"templates" : {
 					"default" : {
@@ -23,7 +23,7 @@
 				}
 			},
 			"fs_forest" : {
-				"name" : "Dump Tomb",
+				"name" : "魔虫古洞",
 				"creatures" : [[ "fs_stag" ]],
 				"templates" : {
 					"default" : {	
@@ -33,7 +33,7 @@
 				}
 			},
 			"fs_GodessTemple" : {
-				"name" : "Bug Lady Temple",
+				"name" : "巫女神庙",
 				"creatures" : [[ "fs_priestess" ]],
 				"templates" : {
 					"default" : {
@@ -43,7 +43,7 @@
 				}
 			},
 			"fs_SpiderDomain" : {
-				"name" : "Spider Temple",
+				"name" : "古蛛领地",
 				"creatures" : [[ "fs_giantSpider" ]],
 				"guards" : true,
 				"templates" : {
@@ -54,7 +54,7 @@
 				}
 			},
 			"fs_Stonehenge'sNest" : {
-				"name" : "Hippogriff Nest",
+				"name" : "崖柏鹫巢",
 				"creatures" : [[ "fs_hippogriff" ]],
 				"guards" : true,
 				"templates" : {
@@ -65,7 +65,7 @@
 				}
 			},
 			"fs_gudong" : {
-				"name" : "Quiet Oakwood",
+				"name" : "魔法森林",
 				"creatures" : [[ "fs_Giant" ]],
 				"templates" : {
 					"default" : {
@@ -75,7 +75,7 @@
 				}
 			},
 			"fs_FieldRuins" : {
-				"name" : "Mantis Temple",
+				"name" : "虫神古迹",
 				"creatures" : [[ "fs_centamonthThrower" ]],
 				"guards" : true,
 				"templates" : {

@@ -3,8 +3,8 @@
 	{
 		"name" :
 		{
-			"singular" : "Beetle",
-			"plural" : "Beetles"
+			"singular" : "甲虫",
+			"plural" : "甲虫"
 		},
 		"upgrades":
 		[

@@ -16,7 +16,7 @@
 				}
 			}
 		},
-		"name" : "Runemaster",
+		"name" : "牧虫巫师",
 		"faction" : "wildvalley",
 		"commander" : "fs_healer",
 		"affinity" : "magic",

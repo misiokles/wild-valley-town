@@ -1,8 +1,7 @@
 { 
 	"wildvalley" : {
-		"name" : "Wild Valley",
-		"description" : "{Wild Valley}\nAlignment: Neutral, Order\nTerrain: Grasslands\nLocation: Continent - Antagarich, Erathian southern mountain valley\nThe Wild Valley is a medium-sized faction that was created under the leadership of a young fallen nobleman who absorbed war-weary soldiers, homeless women and children, peace-loving artisans, and great elves who had regained their freedom. In the process of consolidating their power, they gained a way to tame the beetles in the wild valley, and thus they had a way to defend themselves in war.",
-		"alignment" : "neutral",
+		"name": "Wild Valley",
+		"description": "{Wild Valley}\nAlignment: Neutral, Lawful\nNative Terrain: Grassland\nLocation: Entagre Continent – Southern mountain valleys of Erathia\nFormed under the guidance of a young fallen noble, the Wild Valley faction gathered war-weary soldiers, homeless women and children, peace-loving craftsmen, and freed High Elves. During its founding, the people of Wild Valley discovered a way to tame insect creatures within the desolate valleys, granting them the means to defend themselves in times of war.",		"alignment" : "neutral",
 		"boat" : "boatFortress",
 		"nativeTerrain": "grass",
 		"creatureBackground" : { 
@@ -37,21 +36,21 @@
 			],
 			"guildWindow" : "wildvalley/town/mageguild",
 			"names" : [
-				"Yasem",
-				"Tugela",
+				"Peru Artham",
+				"Tugrakabad",
 				"Dunnottar",
 				"Dunluce",
-				"Ogrod",
-				"Heidel",
-				"Streuli",
+				"Ogrodzieniec",
+				"Heidelberg",
+				"Storelli",
 				"Whitby",
 				"Newcastle",
-				"Korf",
-				"Wheatley",
-				"Siu",
-				"Dornan",
+				"Cove",
+				"Whitley",
+				"Durlan",
+				"Eilean Donan",
 				"Urquhart",
-				"Lanza"
+				"Lochranza"
 			],
 			"hallBackground" : "wildvalley/town/TPTHBKCS.bmp",
             "buildingsIcons": "wildvalley/townhall.def",

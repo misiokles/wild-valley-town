@@ -3,8 +3,8 @@
 	{
 		"name" :
 		{
-			"singular" : "Ancient Spider",
-			"plural" : "Ancient Spiders"
+			"singular" : "摄魂巨蛛",
+			"plural" : "摄魂巨蛛"
 		},
 		"level" : 5,
 		"special" : false,
@@ -35,7 +35,7 @@
 		"doubleWide" : true,
 		"abilities" : {
 			"fear" : { 
-				"type" : "FEAR"
+				"type" : "FEARFUL"
 			},
 			"predator" : { 
 				"type" : "NO_MORALE"

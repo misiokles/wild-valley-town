@@ -3,8 +3,8 @@
 	{
 		"name" :
 		{
-			"singular" : "Golden Beetle",
-			"plural" : "Golden Beetles"
+			"singular" : "金甲虫",
+			"plural" : "金甲虫"
 		},
 		"level" : 1,
 		"special" : false,
