@@ -17,13 +17,12 @@
 			{ "level" : "basic", "skill" : "offence" },
 			{ "level" : "basic", "skill" : "archery" }
 		],
-		"specialty": //+1 dmg
+		"specialty" : //+1 dmg
 			{
-				"bonuses":{
-				"damage":
-					{
-						"type": "CREATURE_DAMAGE",
-						"subtype": "creatureDamageBoth",
+				"bonuses" : {
+				"damage" : {
+						"type" : "CREATURE_DAMAGE",
+						"subtype" : "creatureDamageBoth",
 						"val" : 1,
 						"valueType" : "BASE_NUMBER"
 					}

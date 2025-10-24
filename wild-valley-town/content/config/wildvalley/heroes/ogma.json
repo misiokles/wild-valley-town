@@ -18,11 +18,10 @@
 		],
 		"specialty" : {				
 				"bonuses" : {
-				  "LUCK":	
-					{
+				  "LUCK" : {
 					"type" : "LUCK",
 					"val" : -2,
-					"propagator": "BATTLE_WIDE",
+					"propagator" : "BATTLE_WIDE",
 					"propagationUpdater" : "BONUS_OWNER_UPDATER",
 					"limiters" : [ "OPPOSITE_SIDE" ],
 					"stacking" : "面对-1运气特长的英雄"

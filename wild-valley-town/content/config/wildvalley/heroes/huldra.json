@@ -22,7 +22,7 @@
 				"bonuses" : {
 						"noFleeing" : {
 						"type" : "BATTLE_NO_FLEEING",
-				        "propagator": "BATTLE_WIDE"
+				        "propagator" : "BATTLE_WIDE"
 					}
 				}				
 			},

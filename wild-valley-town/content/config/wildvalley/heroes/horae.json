@@ -17,15 +17,14 @@
 			{ "level" : "basic", "skill" : "wisdom" },
 			{ "level" : "basic", "skill" : "earthMagic" }
 		],
-		"specialty" : 
-			{				
+		"specialty" : {				
 				"bonuses" : {
-					"earthquake": {
+					"earthquake" : {
 					"type" : "SPELL",
 					"subtype" : "spell.earthquake",
 					"val" : 3
 				},
-				"maxEarthquake": {
+				"maxEarthquake" : {
 					"subtype" : "spell.earthquake",
 					"type" : "SPELL",
 					"val" : 3,

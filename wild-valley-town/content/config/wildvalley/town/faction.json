@@ -1,9 +1,9 @@
 { 
 	"wildvalley" : {
-		"name": "Wild Valley",
-		"description": "{Wild Valley}\nAlignment: Neutral, Lawful\nNative Terrain: Grassland\nLocation: Entagre Continent – Southern mountain valleys of Erathia\nFormed under the guidance of a young fallen noble, the Wild Valley faction gathered war-weary soldiers, homeless women and children, peace-loving craftsmen, and freed High Elves. During its founding, the people of Wild Valley discovered a way to tame insect creatures within the desolate valleys, granting them the means to defend themselves in times of war.",		"alignment" : "neutral",
+		"name" : "Wild Valley",
+		"description" : "{Wild Valley}\nAlignment: Neutral, Lawful\nNative Terrain: Grassland\nLocation: Entagre Continent – Southern mountain valleys of Erathia\nFormed under the guidance of a young fallen noble, the Wild Valley faction gathered war-weary soldiers, homeless women and children, peace-loving craftsmen, and freed High Elves. During its founding, the people of Wild Valley discovered a way to tame insect creatures within the desolate valleys, granting them the means to defend themselves in times of war.",		"alignment" : "neutral",
 		"boat" : "boatFortress",
-		"nativeTerrain": "grass",
+		"nativeTerrain" : "grass",
 		"creatureBackground" : { 
 			"120px" : "wildvalley/creaturebg120px",
 			"130px" : "wildvalley/creaturebg130px"
@@ -18,9 +18,9 @@
 				},
 				"templates" : {
 					"capitol" : { "animation" : "wildvalley/map/town-capitol.def" },
-					"castle"  : { "animation" : "wildvalley/map/town-castle.def" },
+					"castle" : { "animation" : "wildvalley/map/town-castle.def" },
 					"citadel" : { "animation" : "wildvalley/map/town-citadel.def" },
-					"fort"    : { "animation" : "wildvalley/map/town-fort.def" },
+					"fort" : { "animation" : "wildvalley/map/town-fort.def" },
 					"village" : { "animation" : "wildvalley/map/town-village.def" }
 				}
 			},
@@ -53,7 +53,7 @@
 				"Lochranza"
 			],
 			"hallBackground" : "wildvalley/town/TPTHBKCS.bmp",
-            "buildingsIcons": "wildvalley/townhall.def",
+            "buildingsIcons" : "wildvalley/townhall.def",
 			"hallSlots" : [
 				[
 					[ "villageHall","townHall","cityHall","capitol"],

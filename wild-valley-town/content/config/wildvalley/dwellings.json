@@ -9,7 +9,8 @@
 						"animation" : "wildvalley/map/pygmy",
 						"mask" : [ "VVV", "VBB", "VBA" ]
 					}
-				}
+				},
+				"kingdomOverviewImage" : "wildvalley/map/flagports/dw01.def"
 			},
 			"fs_paradise" : {
 				"name" : "清泉溪流",
@@ -20,7 +21,8 @@
 						"mask" : [ "VVV", "VVV", "VAB" ]
 
 					}
-				}
+				},
+				"kingdomOverviewImage" : "wildvalley/map/flagports/dw02.def"
 			},
 			"fs_forest" : {
 				"name" : "魔虫古洞",
@@ -30,7 +32,8 @@
 						"animation" : "wildvalley/map/cavern",
 						"mask" : [ "VVV", "VBB", "VAB" ]
 					}
-				}
+				},
+				"kingdomOverviewImage" : "wildvalley/map/flagports/dw03.def"
 			},
 			"fs_GodessTemple" : {
 				"name" : "巫女神庙",
@@ -40,7 +43,8 @@
 						"animation" : "wildvalley/map/priestess",
 						"mask" : [ "VVV", "VBB", "VAB" ]
 					}
-				}
+				},
+				"kingdomOverviewImage" : "wildvalley/map/flagports/dw04.def"
 			},
 			"fs_SpiderDomain" : {
 				"name" : "古蛛领地",
@@ -51,7 +55,8 @@
 						"animation" : "wildvalley/map/temple",
 						"mask" : [ "VVV", "VBB", "VAB" ]
 					}
-				}
+				},
+				"kingdomOverviewImage" : "wildvalley/map/flagports/dw05.def"
 			},
 			"fs_Stonehenge'sNest" : {
 				"name" : "崖柏鹫巢",
@@ -62,7 +67,8 @@
 						"animation" : "wildvalley/map/cliff",
 						"mask" : [ "VVV", "VBB", "VAB" ]
 					}
-				}
+				},
+				"kingdomOverviewImage" : "wildvalley/map/flagports/dw06a.def"
 			},
 			"fs_gudong" : {
 				"name" : "魔法森林",
@@ -72,7 +78,8 @@
 						"animation" : "wildvalley/map/forest",
 						"mask" : [ "VVV", "VVV", "VBA" ]
 					}
-				}
+				},
+				"kingdomOverviewImage" : "wildvalley/map/flagports/dw06.def"
 			},
 			"fs_FieldRuins" : {
 				"name" : "虫神古迹",
@@ -81,9 +88,10 @@
 				"templates" : {
 					"default" : {
 						"animation" : "wildvalley/map/ruins",
-						"mask" : [ "VVV", "BBB", "BBA" ]
+						"mask" : [ "VVV", "VAB" ]
 					}
-				}
+				},
+				"kingdomOverviewImage" : "wildvalley/map/flagports/dw07.def"
 			}
 		}		
 	}

@@ -1,20 +1,16 @@
 {
-	"fs_lv2upb" : 
-	{
-		"name" :
-		{
+	"fs_lv2upb" : {
+		"name" : {
 			"singular" : "电击虫",
 			"plural" : "电击虫"
 		},
-		"upgrades":
-		[
+		"upgrades" : [
 			"fs_skyHunter"
 		],
 		"level" : 2,
 		"special" : false,
 		"faction" : "wildvalley", 
-		"cost" : 
-		{
+		"cost" : {
 			"gold" : 190
 		},
 		"fightValue" : 210,
@@ -26,46 +22,40 @@
 		"hitPoints" : 12,
 		"shots" : 8,
 		"speed" : 8,
-		"damage" :
-		{
+		"damage" : {
 			"min" : 2,
 			"max" : 4
 		},
 		"spellPoints" : 0,
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"min" : 18,
 			"max" : 27
 		},
 		"doubleWide" : false,
 		"abilities" : {
-			"canFly" : 
-			{
+			"canFly" : {
 				"type" : "FLYING"
 			},
-			"shooter": {
-				"type":"SHOOTER"
+			"shooter" : {
+				"type" : "SHOOTER"
 			},
-			"fighter": {
-				"type": "NO_MELEE_PENALTY"
+			"fighter" : {
+				"type" : "NO_MELEE_PENALTY"
 			},
-			"paralize" :
-			{
+			"paralize" : {
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "spell.paralyze",
 				"val" : 20
 			},
-			"castssor1" :
-			{
+			"castssor1" : {
 				"type" : "OPENING_BATTLE_SPELL",
 				"subtype" : "spell.airWeak",
 				"val" : 0,
 				"propagator" : "HERO"
 			}
 		},
-		"hasDoubleWeek": false,
-		"graphics" :
-		{
+		"hasDoubleWeek" : false,
+		"graphics" : {
 			"animation" : "wildvalley/battle/creatures/lv2upb.def",
 			"map" : "wildvalley/map/creatures/lv2upbmap.def",
 			"iconSmall" : "wildvalley/iconsSmall/lv2upbsmall.bmp",
@@ -82,23 +72,21 @@
 					"upperX" : 38,
 					"upperY" : -65
 				},
-				"projectile": "wildvalley/projectiles/electricball.def"
+				"projectile" : "wildvalley/projectiles/electricball.def"
 			},
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1.00,
 				"idle" : 11.00,
 				"attack" : 1.00
 			}
 		},
-		"sound" :
-		{
-			"attack": "wildvalley/scarAtt.wav",
-			"defend": "wildvalley/scarDef.wav",
-			"killed": "wildvalley/scarDie.wav",
-			"move": "wildvalley/scarWalk.wav",
-			"wince": "wildvalley/scarHit.wav",
-			"shoot": "GTITSHOT.wav"
+		"sound" : {
+			"attack" : "wildvalley/scarAtt.wav",
+			"defend" : "wildvalley/scarDef.wav",
+			"killed" : "wildvalley/scarDie.wav",
+			"move" : "wildvalley/scarWalk.wav",
+			"wince" : "wildvalley/scarHit.wav",
+			"shoot" : "GTITSHOT.wav"
 		}
 	}
 }

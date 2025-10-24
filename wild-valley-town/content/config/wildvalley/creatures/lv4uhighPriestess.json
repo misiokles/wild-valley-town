@@ -1,16 +1,13 @@
 {
-	"fs_highPriestess" : 
-	{
-		"name" :
-		{
+	"fs_highPriestess" : {
+		"name" : {
 			"singular" : "牧虫女巫医",
 			"plural" : "牧虫女巫医"
 		},
 		"level" : 4,
 		"special" : false,
 		"faction" : "wildvalley", 
-		"cost" : 
-		{
+		"cost" : {
 			"gold" : 400
 		},
 		"fightValue" : 470,
@@ -21,66 +18,58 @@
 		"hitPoints" : 27,
 		"shots" : 18,
 		"speed" : 6,
-		"damage" :
-		{
+		"damage" : {
 			"min" : 8,
 			"max" : 10
 		},
 		"spellPoints" : 3,
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"min" : 11,
 			"max" : 17
 		},
 		"doubleWide" : false,
 		"abilities" : {
-			"shooter": {
-				"type":"SHOOTER"
+			"shooter" : {
+				"type" : "SHOOTER"
 			},
-			"magic": {
-				"type": "MAGIC_MIRROR",
-				"val": 20
+			"magic" : {
+				"type" : "MAGIC_MIRROR",
+				"val" : 20
 			},
-			"fighter": {
-				"type": "NO_MELEE_PENALTY"
+			"fighter" : {
+				"type" : "NO_MELEE_PENALTY"
 			},
-			"healLife":
-			{
+			"healLife" : {
 				"type" : "SPELLCASTER",
 				"subtype" : "spell.cure",
 				"val" : 2
 			},
-			"healPower" : 
-			{
+			"healPower" : {
 				"type" : "SPECIFIC_SPELL_POWER",
 				"subtype" : "spell.cure",
 				"val" : 30
 			},
 
-			"spellPoints" : 
-			{
+			"spellPoints" : {
 				"type" : "CASTS",
 				"val" : 3
 			}
 		},
-		"hasDoubleWeek": false,
-		"graphics" :
-		{
+		"hasDoubleWeek" : false,
+		"graphics" : {
 			"animation" : "wildvalley/battle/creatures/lv4up.def",
 			"map" : "wildvalley/map/creatures/lv4upmap.def",
 			"iconSmall" : "wildvalley/iconsSmall/lv4upsmall.png",
 			"iconLarge" : "wildvalley/iconsBig/lv4uplarge.png",
 			"timeBetweenFidgets" : 1.00,
 			
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1.40,
 				"idle" : 12.00,
 				"attack" : 1.00
 			},
-			"missile" :
-			{
-				"projectile": "wildvalley/projectiles/green.def",
+			"missile" : {
+				"projectile" : "wildvalley/projectiles/green.def",
 				"attackClimaxFrame" : 8,
 				"frameAngles" : [ 90, 72, 45, 27, 0, -27, -45, -72, -90 ],
 				"offset" : {
@@ -93,14 +82,13 @@
 				}
 			}
 		},
-		"sound" :
-		{
-			"attack": "ZELTATTK.wav",
-			"defend": "ZELTDFND.wav",
-			"killed": "ZELTKILL.wav",
-			"move": "ZELTMOVE.wav",
-			"shoot": "ZELTSHOT.wav",
-			"wince": "ZELTWNCE.wav"
+		"sound" : {
+			"attack" : "ZELTATTK.wav",
+			"defend" : "ZELTDFND.wav",
+			"killed" : "ZELTKILL.wav",
+			"move" : "ZELTMOVE.wav",
+			"shoot" : "ZELTSHOT.wav",
+			"wince" : "ZELTWNCE.wav"
 		}
 	}
 }

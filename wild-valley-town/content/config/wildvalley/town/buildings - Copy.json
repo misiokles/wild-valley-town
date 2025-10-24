@@ -8,17 +8,17 @@
 					"name" : "1级魔法行会"
 				},
 				"mageGuild2" : {
-					"cost" : { "gold" : 1000, "ore" : 5, "wood" : 5, "crystal": 4,"sulfur": 4, "mercury": 4, "gems": 4},
+					"cost" : { "gold" : 1000, "ore" : 5, "wood" : 5, "crystal" : 4,"sulfur" : 4, "mercury" : 4, "gems" : 4},
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "2级魔法行会",
 				},
 				"mageGuild3" : {
-					"cost" : { "gold" : 1000, "ore" : 5, "wood" : 5, "crystal": 6,"sulfur": 6, "mercury": 6, "gems": 6},
+					"cost" : { "gold" : 1000, "ore" : 5, "wood" : 5, "crystal" : 6,"sulfur" : 6, "mercury" : 6, "gems" : 6},
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "3级魔法行会",
 				},
 				"mageGuild4" : {
-					"cost" : { "gold" : 1000, "ore" : 5, "wood" : 5, "crystal": 8,"sulfur": 8, "mercury": 8, "gems": 8},
+					"cost" : { "gold" : 1000, "ore" : 5, "wood" : 5, "crystal" : 8,"sulfur" : 8, "mercury" : 8, "gems" : 8},
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "4级魔法行会",
 				},
@@ -28,7 +28,7 @@
 					"name" : "酒馆"
 				},
 				"shipyard" : {
-					"cost" : { "gold" : 2000, "ore" : 0, "wood" : 20, "crystal": 0,"sulfur": 0, "mercury": 0, "gems": 0},
+					"cost" : { "gold" : 2000, "ore" : 0, "wood" : 20, "crystal" : 0,"sulfur" : 0, "mercury" : 0, "gems" : 0},
 					"description" : "船坞允许你购买船只。",
 					"name" : "船坞"
 				},
@@ -50,28 +50,28 @@
 				"villageHall" : {
 					"description" : "议事堂可以让你购买城镇建筑，并每天向你提供500个金币。",
 					"name" : "议事堂",
-					"produce": { "gold": 500 }
+					"produce" : { "gold" : 500 }
 				},
 				"townHall" : {
 					"cost" : { "gold" : 2500 },
 					"description" : "内政厅可以让你购买城镇建筑，并每天向你提供1000个金币。",
 					"name" : "内政厅",
 					"requires" : [ "tavern" ],
-					"produce": { "gold": 1000 }
+					"produce" : { "gold" : 1000 }
 				},
 				"cityHall" : {
 					"cost" : { "gold" : 5000 },
 					"description" : "议会可以让你购买城镇建筑并每天向你提供2000个金币。",
 					"name" : "议会",
 					"requires" : [ "allOf", [ "mageGuild1" ], [ "blacksmith" ], [ "marketplace" ] ],
-					"produce": { "gold": 2000 }
+					"produce" : { "gold" : 2000 }
 				},
 				"capitol" : {
 					"cost" : { "gold" : 10000 },
 					"description" : "国会每天向你提供4000个金币。",
 					"name" : "国会",
 					"requires" : [ "castle" ],
-					"produce": { "gold": 4000 }
+					"produce" : { "gold" : 4000 }
 				},
 				"marketplace" : {
 					"cost" : { "gold" : 500, "wood" : 5 },
@@ -85,7 +85,7 @@
 					"requires" : [
 						"allOf",["fort"],["marketplace"]
 					],
-					"produce": { "wood": 1,"ore": 1 }
+					"produce" : { "wood" : 1,"ore" : 1 }
 				},
 				"blacksmith" : {
 					"cost" : { "gold" : 1000, "wood" : 5 },
@@ -140,7 +140,7 @@
 					"description" : "地窖每天为你的王国额外提供500个金币。",
 					"id" : 21,
 					"name" : "地窖", 
-				 	"produce": { "gold": 500 }, 
+				 	"produce" : { "gold" : 500 }, 
 					"requires" : [
 						"allOf",["resourceSilo"]],
 				},
@@ -149,11 +149,11 @@
 					"description" : "巨像可以是驻守英雄攻击力+2",
 					"id" : 22,
 					"name" : "巨像",
-					"bonuses": [
+					"bonuses" : [
 						{
-							"type": "PRIMARY_SKILL",
-							"subtype": "primarySkill.attack",
-							"val": 2
+							"type" : "PRIMARY_SKILL",
+							"subtype" : "primarySkill.attack",
+							"val" : 2
 						}
 					],
 					"requires" : [
@@ -180,12 +180,12 @@
 					"description" : "天空岛使每周的生物产量提高50%，每天为你的王国额外提供5000个金币，所有英雄可以使用最高等级的气系魔法，并使驻守英雄的力量和智力各+7。",
 					"mode" : "grail",
 					"name" : "天空岛",
-                    "bonuses":[	
-					       {"type": "PRIMARY_SKILL", "subtype": "primarySkill.knowledge","val": 7 },
-						   {"type": "PRIMARY_SKILL", "subtype": "primarySkill.spellpower","val": 7 },
-					       {"type": "MAGIC_SCHOOL_SKILL", "subtype": "air","val": 3,"propagator": "PLAYER"  }
+                    "bonuses" : [	
+					       {"type" : "PRIMARY_SKILL", "subtype" : "primarySkill.knowledge","val" : 7 },
+						   {"type" : "PRIMARY_SKILL", "subtype" : "primarySkill.spellpower","val" : 7 },
+					       {"type" : "MAGIC_SCHOOL_SKILL", "subtype" : "air","val" : 3,"propagator" : "PLAYER"  }
 					],
-					"produce": { "gold": 5000 }
+					"produce" : { "gold" : 5000 }
 				},
 				"dwellingLvl1" : {
 					"cost" : { "gold" : 500, "wood" : 5, "ore" : 5},
@@ -210,7 +210,7 @@
 					]
 				},
 				"dwellingLvl4" : {
-					"cost" : { "gold" : 2000, "wood" : 10, "mercury": 4},
+					"cost" : { "gold" : 2000, "wood" : 10, "mercury" : 4},
 					"description" : "巫女神庙允许你招募牧虫女巫。",
 					"name" : "巫女神庙",
 					"requires" : [ 
@@ -218,7 +218,7 @@
 					]
 				},
 				"dwellingLvl5" : {
-					"cost" : { "gold" : 2500, "ore" : 10, "gems": 4},
+					"cost" : { "gold" : 2500, "ore" : 10, "gems" : 4},
 					"description" : "古蛛领地允许你招募古巨蛛。",
 					"name" : "古蛛领地",
 					"requires" : [ 
@@ -226,7 +226,7 @@
 					]
 				},
 				"dwellingLvl6" : {
-					"cost" : { "gold" : 4000, "wood" : 12, "crystal": 4,"sulfur": 4},
+					"cost" : { "gold" : 4000, "wood" : 12, "crystal" : 4,"sulfur" : 4},
 					"description" : "魔法森林允许你招募迷虫树妖。",
 					"name" : "魔法森林",
 					"requires" : [ 
@@ -237,7 +237,7 @@
 					]
 				},
 				"dwellingLvl7" : {
-					"cost" : { "gold" : 15000, "wood" : 10, "ore": 10, "crystal": 6,"sulfur": 6, "mercury": 6, "gems": 6},
+					"cost" : { "gold" : 15000, "wood" : 10, "ore" : 10, "crystal" : 6,"sulfur" : 6, "mercury" : 6, "gems" : 6},
 					"description" : "虫神古迹允许你招募巨螳螂。",
 					"name" : "虫神古迹",
 					"requires" : [ 
@@ -254,7 +254,7 @@
 					]
 				},
 				"dwellingUpLvl2" : {
-					"cost" : { "gold" : 1000, "wood" : 5, "ore": 5},
+					"cost" : { "gold" : 1000, "wood" : 5, "ore" : 5},
 					"description" : "高级清泉溪流允许你招募电光虫。",
 					"name" : "高级清泉溪流",
 					"upgrades" : "dwellingLvl2"
@@ -268,7 +268,7 @@
 					]
 				},
 				"dwellingUpLvl4" : {
-					"cost" : { "gold" : 1500, "wood" : 5, "mercury": 5},
+					"cost" : { "gold" : 1500, "wood" : 5, "mercury" : 5},
 					"description" : "高级巫女神庙允许你招募牧虫女巫医。",
 					"name" : "高级巫女神庙",
 					"upgrades" : "dwellingLvl4",
@@ -277,7 +277,7 @@
 					]
 				},
 				"dwellingUpLvl5" : {
-					"cost" : { "gold" : 2000, "ore" : 5, "gems": 5},
+					"cost" : { "gold" : 2000, "ore" : 5, "gems" : 5},
 					"description" : "高级古蛛领地允许你招募摄魂巨蛛。",
 					"name" : "高级古蛛领地",
 					"upgrades" : "dwellingLvl5",
@@ -286,7 +286,7 @@
 					]
 				},
 				"dwellingUpLvl6" : {
-					"cost" : { "gold" : 3000, "wood" : 15, "crystal": 5,"sulfur": 5},
+					"cost" : { "gold" : 3000, "wood" : 15, "crystal" : 5,"sulfur" : 5},
 					"description" : "高级魔法森林允许你招募虫栖树妖。",
 					"name" : "高级魔法森林",
 					"upgrades" : "dwellingLvl6",
@@ -295,7 +295,7 @@
 					]
 				},
 				"dwellingUpLvl7" : {
-					"cost" : { "gold" : 18000, "ore" : 12, "wood" : 12, "crystal": 7,"sulfur": 7, "mercury": 7, "gems": 7},
+					"cost" : { "gold" : 18000, "ore" : 12, "wood" : 12, "crystal" : 7,"sulfur" : 7, "mercury" : 7, "gems" : 7},
 					"description" : "高级虫神古迹允许你招募金刀螳螂",
 					"name" : "高级虫神古迹",
 					"upgrades" : "dwellingLvl7",
@@ -304,14 +304,14 @@
 					]
 				},
 				"dwellingUpLvl2b" : {
-					"cost" : { "gold" : 1000, "wood" : 5, "ore": 5},
+					"cost" : { "gold" : 1000, "wood" : 5, "ore" : 5},
 					"description" : "高级清泉溪流允许你招募电光虫和电击虫，并且可以在城中进行转换。",
 					"name" : "高级清泉溪流",
 					"upgrades" : "dwellingUpLvl2",
 					"id" : 56
 				},
 				"dwellingAlternateLvl6" : {
-					"cost" : { "gold" : 4000, "ore" : 12, "crystal": 4,"sulfur": 4},
+					"cost" : { "gold" : 4000, "ore" : 12, "crystal" : 4,"sulfur" : 4},
 					"description" : "崖柏鹫巢允许你招募牧虫鹫。",
 					"id" : 49,
 					"name" : "崖柏鹫巢",
@@ -324,7 +324,7 @@
 					
 				},
 				"dwellingAlternateUpLvl6" : {
-					"cost" : { "gold" : 3000, "ore" : 15, "crystal": 5,"sulfur": 5},
+					"cost" : { "gold" : 3000, "ore" : 15, "crystal" : 5,"sulfur" : 5},
 					"description" : "高级崖柏鹫巢允许你招募牧虫鹫王。",
 					"id" : 57,
 					"name" : "高级崖柏鹫巢",

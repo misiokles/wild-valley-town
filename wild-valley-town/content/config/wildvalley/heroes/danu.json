@@ -19,15 +19,7 @@
 			{ "level" : "basic", "skill" : "sorcery" }
 		],
 		"specialty" : {
-			"bonuses" : {
-				"sorcery" : {
-					"targetSourceType" : "SECONDARY_SKILL",
-					"type" : "SPELL_DAMAGE",
-					"updater" : "TIMES_HERO_LEVEL",
-					"val" : 5,
-					"valueType" : "PERCENT_TO_TARGET_TYPE"
-				}
-			}
+			"secondary" : "sorcery"
 		},
 		"texts" : {
 			"biography" : "达努曾经是一位效力于帝国的魔法师，长期的战争中她失去了许多战友和亲人，于是她开始厌恶战争。一次偶然的机会，达努遇到了迁移中的荒谷势力，寻找和平居所的目标使她立刻决定加入队伍。",

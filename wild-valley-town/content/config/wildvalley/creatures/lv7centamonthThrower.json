@@ -1,12 +1,10 @@
 {
 	"fs_centamonthThrower" : {
 		"abilities" : {
-			"canFly" : 
-			{
+			"canFly" : {
 				"type" : "FLYING"
 			},
-			"king1" :
-			{
+			"king1" : {
 				"type" : "KING",
 	            "val" : 0
 			}
@@ -37,8 +35,8 @@
 			"attack" : "wildvalley/SmtsATTK.wav",
 			"defend" : "wildvalley/SmtsDFND.wav",
 			"killed" : "wildvalley/SmtsKILL.wav",
-			"move" :   "wildvalley/SmtsMOVE.wav",
-			"wince" :  "wildvalley/SmtsWNCE.wav"
+			"move" : "wildvalley/SmtsMOVE.wav",
+			"wince" : "wildvalley/SmtsWNCE.wav"
 		},
 		"speed" : 10,
 		"upgrades" : [ "fs_centamonthHunter" ]

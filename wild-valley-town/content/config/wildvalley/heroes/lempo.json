@@ -17,16 +17,7 @@
 			{ "level" : "basic", "skill" : "archery" }
 		],
 		"specialty" : {
-			"bonuses" : {
-				"logistics" : {
-					"targetSourceType" : "SECONDARY_SKILL",
-					"subtype" : "heroMovementLand",
-					"type" : "MOVEMENT",
-					"updater" : "TIMES_HERO_LEVEL",
-					"val" : 5,
-					"valueType" : "PERCENT_TO_TARGET_TYPE"
-				}
-			}
+			"secondary" : "logistics"
 		},
 		"texts" : {
 			"biography" : "伦波天生就是个猎人，他精通狙击，拥有丰富的经验，曾经是帝国军队优秀的特种兵，即使在最困难的地形上也能追踪目标。后来他厌恶了贵族间的战争，选择加入荒谷开始和平的隐居生活。",

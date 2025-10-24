@@ -1,17 +1,17 @@
 {
 	"fs_centamonthHunter" : {
 			"abilities" : {
-				"canFly" :{
+				"canFly" : {
 				"type" : "FLYING"
 			},
-			"king1" :{
+			"king1" : {
 				"type" : "KING",
 				"val" : 0
 			},
-			"binds": {
-				"type": "SPELL_AFTER_ATTACK",
-				"subtype": "spell.bind",
-				"val": 100,
+			"binds" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "spell.bind",
+				"val" : 100,
 				"addInfo" : 2000 // FIXME: replace with range field?
 			}
 		},
@@ -41,8 +41,8 @@
 			"attack" : "wildvalley/SmtsATTK.wav",
 			"defend" : "wildvalley/SmtsDFND.wav",
 			"killed" : "wildvalley/SmtsKILL.wav",
-			"move" :   "wildvalley/SmtsMOVE.wav",
-			"wince" :  "wildvalley/SmtsWNCE.wav"
+			"move" : "wildvalley/SmtsMOVE.wav",
+			"wince" : "wildvalley/SmtsWNCE.wav"
 		},
 		"speed" : 15,
 	}

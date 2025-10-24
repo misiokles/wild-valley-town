@@ -19,19 +19,19 @@
 		],
 		"specialty" : {
 				"bonuses" : {
-			"magicVulnerability":			{
+			"magicVulnerability" : {
 				"type" : "NEGATE_ALL_NATURAL_IMMUNITIES",
 				"subtype" : "immunityBattleWide",
 				"val" : 0,
 				"valueType" : "BASE_NUMBER",
-				"propagator": "BATTLE_WIDE"
+				"propagator" : "BATTLE_WIDE"
 					},
-			"magicVulnerability2":			{
+			"magicVulnerability2" : {
 				"type" : "NEGATE_ALL_NATURAL_IMMUNITIES",
 				"subtype" : "immunityEnemyHero",
 				"val" : 0,
 				"valueType" : "BASE_NUMBER",
-				"propagator": "BATTLE_WIDE"
+				"propagator" : "BATTLE_WIDE"
 					
 					}
 			}	

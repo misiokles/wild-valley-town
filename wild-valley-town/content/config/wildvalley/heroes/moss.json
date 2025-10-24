@@ -16,13 +16,10 @@
 			{ "level" : "basic", "skill" : "logistics" },
 			{ "level" : "basic", "skill" : "tactics" }
 		],
-		"specialty" : 
-			{				
+		"specialty" : {				
 				"bonuses" : {
-					"stacksSpeed" :
-					{
-						"addInfo" : 0,
-						"propagator": "BATTLE_WIDE",
+					"stacksSpeed" : {
+						"propagator" : "BATTLE_WIDE",
 					    "propagationUpdater" : "BONUS_OWNER_UPDATER",
 						"limiters" : [ "OPPOSITE_SIDE" ],
 						"type" : "STACKS_SPEED",

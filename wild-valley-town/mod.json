@@ -3,15 +3,25 @@
 	"description" : "Wild Valley",
 	"author" : "红枫居士",
 	"contact" : "http://vcmi.eu/",
-	"version" : "0.5",
-	"language": "chinese",
-	"chinese":
-	{
-		"name": "荒谷",
-		"description": "新城镇荒谷"
-	},
+	"version" : "0.6.0",
+	"language" : "chinese",
 	"modType" : "Town",
-        "factions" : [
+	"changelog" : {
+		"0.6.0" : [
+			"Update format to vcmi-1.7 version"
+		],
+		"0.5.0" : [
+			"Initial release"
+		]
+	},
+	"compatibility" : {
+		"min" : "1.7.0"
+	},	
+	"chinese" : {
+		"name" : "荒谷",
+		"description" : "新城镇荒谷"
+	},
+    "factions" : [
 		"config/wildvalley/town/buildings.json",
 		"config/wildvalley/town/faction.json",
 		"config/wildvalley/town/siege.json",
@@ -19,8 +29,7 @@
 		"config/wildvalley/town/structures.json",
 		"config/wildvalley/town/puzzle.json"
         ],
-	"creatures" :
-	[		
+	"creatures" : [		
         "config/wildvalley/creatures/lv1pygmy.json",
 		"config/wildvalley/creatures/lv1upygmyWarrior.json",
 		"config/wildvalley/creatures/lv2birdStalker.json",
@@ -41,14 +50,12 @@
 		"config/wildvalley/creatures/comhealer.json",
 		"config/wildvalley/creatures/stack_exp.json"
 	],
-	"heroClasses" :
-	[
+	"heroClasses" : [
 
 		"config/wildvalley/classes/runemaster.json",
 		"config/wildvalley/classes/savage.json"
 	],
-	"heroes" :
-	[
+	"heroes" : [
 		"config/wildvalley/heroes/abok.json",
 		"config/wildvalley/heroes/aker.json",
 		"config/wildvalley/heroes/aodh.json",
@@ -72,8 +79,7 @@
 		"config/wildvalley/heroes/xericks.json",
 		"config/wildvalley/heroes/wrlik.json"
 	],
-	"spells" :
-	[
+	"spells" : [
 		"config/wildvalley/NewOldSpells/airWeak.json",
 		"config/wildvalley/NewOldSpells/airWeakness.json",
 		"config/wildvalley/NewOldSpells/earthWeakness.json",

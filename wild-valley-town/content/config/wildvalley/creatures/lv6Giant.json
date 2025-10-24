@@ -1,24 +1,20 @@
 {
-	"fs_Giant":
-	{
-		"name" :
-		{
+	"fs_Giant" : {
+		"name" : {
 			"plural" : "迷虫树妖",
 			"singular" : "迷虫树妖"
 		},
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"min" : 5,
 			"max" : 12
 		},
 		"faction" : "wildvalley",
-		"upgrades": ["fs_MountainGian"],
+		"upgrades" : ["fs_MountainGian"],
 		"level" : 6,
 		"attack" : 10,
 		"defense" : 16,
 		"doubleWide" : true,
-		"damage" :
-		{
+		"damage" : {
 			 "min" : 10,
 			 "max" : 20
 		},
@@ -27,78 +23,65 @@
 		"speed" : 4,
 		"fightValue" : 1650,
 		"aiValue" : 1940,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 1000
 		},
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "wildvalley/battle/creatures/lv6.def",
 			"map" : "wildvalley/map/creatures/lv6map.def",
 			"iconSmall" : "wildvalley/iconsSmall/lv6small.png",
 			"iconLarge" : "wildvalley/iconsBig/lv6large.png",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1,
 				"attack" : 1,
 				"idle" : 10
 			}
 		},
 		
-		"sound" :
-		{
-			"attack": "TREEATTK.wav",
-			"defend": "TREEDFND.wav",
-			"killed": "TREEKILL.wav",
-			"move": "TREEMOVE.wav",
-			"wince": "TREEWNCE.wav"
+		"sound" : {
+			"attack" : "TREEATTK.wav",
+			"defend" : "TREEDFND.wav",
+			"killed" : "TREEKILL.wav",
+			"move" : "TREEMOVE.wav",
+			"wince" : "TREEWNCE.wav"
                },
-		"abilities" :
-		{
-			"casts bind after attack" :
-			{
+		"abilities" : {
+			"casts bind after attack" : {
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "spell.bind",	//72 
 				"val" : 100,
 			},
-			"spellPower" : 
-			{
+			"spellPower" : {
 				"type" : "SPECIFIC_SPELL_POWER",
 				"subtype" : "spell.lightningBolt",
 				"val" : 15
 			},
-			"spellPoints" : 
-			{
+			"spellPoints" : {
 				"type" : "CASTS",
 				"val" : 6
 			},
-			"spellcaster":
-			{
+			"spellcaster" : {
 				"type" : "SPELLCASTER",
 				"subtype" : "spell.lightningBolt",
 				"val" : 2
 			},
-			"summonGuardians" :
-			{
+			"summonGuardians" : {
 				"type" : "SUMMON_GUARDIANS",
 				"subtype" : "creature.fs_pygmyWarrior",
 				"val" : 40,
 			},
-			"easy to burn-fireball" :
-			{
+			"easy to burn-fireball" : {
 				"type" : "MORE_DAMAGE_FROM_SPELL",
 				"val" : 70,
 				"subtype" : "spell.fireball"	//21
 			},
-			"easy to burn-inferno" :
-			{
+			"easy to burn-inferno" : {
 				"type" : "MORE_DAMAGE_FROM_SPELL",
 				"val" : 70,
 				"subtype" : "spell.inferno"	//22
 			},
-			"easy to burn-armageddon" :
-			{
+			"easy to burn-armageddon" : {
 				"type" : "MORE_DAMAGE_FROM_SPELL",
 				"val" : 70,
 				"subtype" : "spell.armageddon"	//26

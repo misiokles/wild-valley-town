@@ -17,16 +17,7 @@
 			{ "level" : "basic", "skill" : "armorer" }
 		],
 		"specialty" : {
-			"bonuses" : {
-				"armorer" : {
-					"type" : "GENERAL_DAMAGE_REDUCTION",
-					"subtype" : "damageTypeAll",
-					"targetSourceType" : "SECONDARY_SKILL",
-					"updater" : "TIMES_HERO_LEVEL",
-					"val" : 5,
-					"valueType" : "PERCENT_TO_TARGET_TYPE"
-				}
-			}
+			"secondary" : "armorer"
 		},
 		"texts" : {
 			"biography" : "亚克被是一位落魄的年轻贵族，荒谷势力最初的四位缔造者之一。少年和青年时期他跟随父亲经历了军事训练和小规模的战争，在他25岁那年，父亲意外死于战场，家道中落。此后他一心想建立自己的势力，为自己而战，成为一方领主。",

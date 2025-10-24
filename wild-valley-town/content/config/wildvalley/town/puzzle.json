@@ -2,7 +2,7 @@
 	"wildvalley" : {
 		"puzzleMap" : {
 			"pieces" : [
-				{ "index" : 1, "x" : 7,  "y" :245 },
+				{ "index" : 1, "x" : 7,  "y" : 245 },
 				{ "index" : 2, "x" : 106,  "y" : 418 },
 				{ "index" : 3, "x" : 7,  "y" : 388 },
 				{ "index" : 4, "x" : 52,  "y" : 265 },

@@ -20,26 +20,26 @@
 		],
 		"specialty" : {
 			"bonuses" : {
-				"airShield": {	
+				"airShield" : {	
 					"subtype" : "spell.airShield",
 					"type" : "SPELL",
 					"val" : 3,
 					"valueType" : "INDEPENDENT_MAX"
 				},
-				"solitary": {	
-					"limiters" : [ { "parameters" : [ "fs_priestess", true ], "type" : "CREATURE_TYPE_LIMITER" } ],
+				"solitary" : {	
+					"limiters" : [ { "creature" : "fs_priestess", "includeUpgrades" : true , "type" : "CREATURE_TYPE_LIMITER" } ],
 					"type" : "NO_WALL_PENALTY"
 				},
-				"witch": {	
-					"limiters" : [ { "parameters" : [ "fs_highPriestess", true ], "type" : "CREATURE_TYPE_LIMITER" } ],
+				"witch" : {	
+					"limiters" : [ { "creature" : "fs_highPriestess", "includeUpgrades" : true , "type" : "CREATURE_TYPE_LIMITER" } ],
 					"type" : "NO_WALL_PENALTY"
 				},
-				"solitary2": {	
-					"limiters" : [ { "parameters" : [ "fs_priestess", true ], "type" : "CREATURE_TYPE_LIMITER" } ],
+				"solitary2" : {	
+					"limiters" : [ { "creature" : "fs_priestess", "includeUpgrades" : true , "type" : "CREATURE_TYPE_LIMITER" } ],
 					"type" : "NO_DISTANCE_PENALTY"
 				},
-				"witch2": {	
-					"limiters" : [ { "parameters" : [ "fs_highPriestess", true ], "type" : "CREATURE_TYPE_LIMITER" } ],
+				"witch2" : {	
+					"limiters" : [ { "creature" : "fs_highPriestess", "includeUpgrades" : true , "type" : "CREATURE_TYPE_LIMITER" } ],
 					"type" : "NO_DISTANCE_PENALTY"
 				}
 			}

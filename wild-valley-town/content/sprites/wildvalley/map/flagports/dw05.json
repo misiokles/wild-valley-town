@@ -1,0 +1,10 @@
+{
+	"basepath" : "wildvalley/map/flagports/",
+	"images" : [
+		{
+			"group" : 0,
+			"frame" : 0,
+			"file" : "dw05"
+		}
+	]
+}
