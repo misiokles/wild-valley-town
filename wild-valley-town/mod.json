@@ -3,10 +3,13 @@
 	"description" : "Wild Valley",
 	"author" : "红枫居士",
 	"contact" : "http://vcmi.eu/",
-	"version" : "0.6.0",
+	"version" : "0.7.0",
 	"language" : "chinese",
 	"modType" : "Town",
 	"changelog" : {
+		"0.7.0" : [
+			"English translation"
+		],
 		"0.6.0" : [
 			"Update format to vcmi-1.7 version"
 		],
@@ -20,6 +23,14 @@
 	"chinese" : {
 		"name" : "荒谷",
 		"description" : "新城镇荒谷"
+	},
+	"english" : {
+		"name" : "Wild Valley town",
+		"description" : "Wild Valley town",
+		"author" : "Frodonh",
+		"translations": [
+			"config/wildvalley/english.json"
+		]
 	},
     "factions" : [
 		"config/wildvalley/town/buildings.json",
