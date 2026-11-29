@@ -14,8 +14,8 @@
 		"defense" : 18,
 		"doubleWide" : true,
 		"damage" : {
-			 "min" : 10,
-			 "max" : 20
+			"min" : 10,
+			"max" : 20
 		},
 		"growth" : 2,
 		"hitPoints" : 80,
@@ -37,19 +37,19 @@
 				"idle" : 10
 			}
 		},
-		
+
 		"sound" : {
 			"attack" : "TREEATTK.wav",
 			"defend" : "TREEDFND.wav",
 			"killed" : "TREEKILL.wav",
 			"move" : "TREEMOVE.wav",
 			"wince" : "TREEWNCE.wav"
-                },
+		},
 		"abilities" : {
 			"casts bind after attack" : {
 				"type" : "SPELL_AFTER_ATTACK",
-				"subtype" : "spell.bind",	//72 
-				"val" : 100,
+				"subtype" : "spell.bind", //72
+				"val" : 100
 			},
 			"increaseManaCost" : {
 				"type" : "CHANGES_SPELL_COST_FOR_ENEMY",
@@ -69,25 +69,29 @@
 				"subtype" : "spell.lightningBolt",
 				"val" : 2
 			},
-			"summonGuardians" : {"type": "COMBAT_EVENT_TRIGGER", "subtype": "summonGuardians", "val": 20, "addInfo": {"creature": "creature.fs_birdStalker"}},
+			"summonGuardians" : {
+				"type" : "COMBAT_EVENT_TRIGGER",
+				"subtype" : "summonGuardians",
+				"val" : 20,
+				"addInfo" : {
+					"creature" : "creature.fs_birdStalker"
+				}
+			},
 			"easy to burn-fireball" : {
 				"type" : "MORE_DAMAGE_FROM_SPELL",
 				"val" : 70,
-				"subtype" : "spell.fireball"	//21
+				"subtype" : "spell.fireball" //21
 			},
 			"easy to burn-inferno" : {
 				"type" : "MORE_DAMAGE_FROM_SPELL",
 				"val" : 70,
-				"subtype" : "spell.inferno"	//22
+				"subtype" : "spell.inferno" //22
 			},
 			"easy to burn-armageddon" : {
 				"type" : "MORE_DAMAGE_FROM_SPELL",
 				"val" : 70,
-				"subtype" : "spell.armageddon"	//26
+				"subtype" : "spell.armageddon" //26
 			}
 		}
 	}
 }
-
-
-
