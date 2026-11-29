@@ -9,14 +9,14 @@
 		],
 		"level" : 6,
 		"special" : false,
-		"faction" : "wildvalley", 
+		"faction" : "wildvalley",
 		"cost" : {
 			"gold" : 1000
 		},
 		"fightValue" : 1692,
 		"aiValue" : 1983,
 		"growth" : 2,
-		
+
 		"attack" : 15,
 		"defense" : 14,
 		"hitPoints" : 100,
@@ -38,7 +38,7 @@
 				"type" : "HP_REGENERATION",
 				"val" : 30
 			},
-			"magicMirror" : { 
+			"magicMirror" : {
 				"type" : "MAGIC_MIRROR",
 				"val" : 15
 			},
@@ -69,12 +69,12 @@
 			"map" : "wildvalley/map/creatures/griff1map.def",
 			"iconSmall" : "wildvalley/iconsSmall/griff1s.png",
 			"iconLarge" : "wildvalley/iconsBig/griff1.png",
-			"timeBetweenFidgets" : 0.80,
-			
+			"timeBetweenFidgets" : 0.8,
+
 			"animationTime" : {
-				"walk" : 1.00,
-				"idle" : 22.00,
-				"attack" : 0.90
+				"walk" : 1.0,
+				"idle" : 22.0,
+				"attack" : 0.9
 			}
 		},
 		"sound" : {

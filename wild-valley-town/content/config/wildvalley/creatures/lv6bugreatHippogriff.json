@@ -6,14 +6,14 @@
 		},
 		"level" : 6,
 		"special" : false,
-		"faction" : "wildvalley", 
+		"faction" : "wildvalley",
 		"cost" : {
 			"gold" : 1300
 		},
 		"fightValue" : 1940,
 		"aiValue" : 2240,
 		"growth" : 2,
-		
+
 		"attack" : 16,
 		"defense" : 16,
 		"hitPoints" : 120,
@@ -31,7 +31,7 @@
 			"flying" : {
 				"type" : "FLYING"
 			},
-			"magicMirror" : { 
+			"magicMirror" : {
 				"type" : "MAGIC_MIRROR",
 				"val" : 25
 			},
@@ -40,11 +40,11 @@
 				"val" : 40
 			},
 			"castWeakness" : {
-			    "type" : "SPELL_AFTER_ATTACK",
-			    "subtype" : "spell.curse",
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "spell.curse",
 				"addInfo" : 1,
-			    "val" : 100
-            },
+				"val" : 100
+			},
 			"hatelv3" : {
 				"type" : "HATE",
 				"subtype" : "creature.fs_stag",
@@ -72,12 +72,12 @@
 			"map" : "wildvalley/map/creatures/griff2map.def",
 			"iconSmall" : "wildvalley/iconsSmall/griff2s.png",
 			"iconLarge" : "wildvalley/iconsBig/griff2.png",
-			"timeBetweenFidgets" : 1.00,
-			
+			"timeBetweenFidgets" : 1.0,
+
 			"animationTime" : {
-				"walk" : 1.00,
-				"idle" : 22.00,
-				"attack" : 1.00
+				"walk" : 1.0,
+				"idle" : 22.0,
+				"attack" : 1.0
 			}
 		},
 		"sound" : {

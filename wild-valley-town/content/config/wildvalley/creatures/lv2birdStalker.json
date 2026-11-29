@@ -5,18 +5,19 @@
 			"plural" : "荧光虫"
 		},
 		"upgrades" : [
-			"fs_skyHunter","fs_lv2upb"
+			"fs_skyHunter",
+			"fs_lv2upb"
 		],
 		"level" : 2,
 		"special" : false,
-		"faction" : "wildvalley", 
+		"faction" : "wildvalley",
 		"cost" : {
 			"gold" : 130
 		},
 		"fightValue" : 120,
 		"aiValue" : 130,
 		"growth" : 9,
-		
+
 		"attack" : 6,
 		"defense" : 4,
 		"hitPoints" : 12,
@@ -41,12 +42,12 @@
 			"map" : "wildvalley/map/creatures/lv2map.def",
 			"iconSmall" : "wildvalley/iconsSmall/lv2small.png",
 			"iconLarge" : "wildvalley/iconsBig/lv2large.png",
-			"timeBetweenFidgets" : 0.80,
-			
+			"timeBetweenFidgets" : 0.8,
+
 			"animationTime" : {
-				"walk" : 1.00,
-				"idle" : 19.00,
-				"attack" : 1.00
+				"walk" : 1.0,
+				"idle" : 19.0,
+				"attack" : 1.0
 			}
 		},
 		"sound" : {

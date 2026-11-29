@@ -9,7 +9,7 @@
 		],
 		"level" : 4,
 		"special" : false,
-		"faction" : "wildvalley", 
+		"faction" : "wildvalley",
 		"cost" : {
 			"gold" : 320
 		},
@@ -49,17 +49,27 @@
 			"map" : "wildvalley/map/creatures/lv4map.def",
 			"iconSmall" : "wildvalley/iconsSmall/lv4small.png",
 			"iconLarge" : "wildvalley/iconsBig/lv4large.png",
-			"timeBetweenFidgets" : 1.10,
-			
+			"timeBetweenFidgets" : 1.1,
+
 			"animationTime" : {
-				"walk" : 1.40,
-				"idle" : 13.00,
-				"attack" : 1.00
+				"walk" : 1.4,
+				"idle" : 13.0,
+				"attack" : 1.0
 			},
 			"missile" : {
 				"projectile" : "wildvalley/projectiles/green.def",
 				"attackClimaxFrame" : 8,
-				"frameAngles" : [ 90, 72, 45, 27, 0, -27, -45, -72, -90 ],
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90
+				],
 				"offset" : {
 					"lowerX" : 0,
 					"lowerY" : 0,

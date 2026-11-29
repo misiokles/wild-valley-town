@@ -8,10 +8,22 @@
 			"specialtyLarge" : "wildvalley/heroes/wrlik/slarge.png",
 			"specialtySmall" : "wildvalley/heroes/wrlik/ssmall.png"
 		},
-                "army" : [
-			{ "creature" : "fs_pygmy", "max" : 10, "min" : 6 },
-			{ "creature" : "fs_hippogriff", "max" : 1, "min" : 1 },
-			{ "creature" : "fs_hippogriff",  "max" : 1, "min" : 1 }
+		"army" : [
+			{
+				"creature" : "fs_pygmy",
+				"max" : 10,
+				"min" : 6
+			},
+			{
+				"creature" : "fs_hippogriff",
+				"max" : 1,
+				"min" : 1
+			},
+			{
+				"creature" : "fs_hippogriff",
+				"max" : 1,
+				"min" : 1
+			}
 		],
 		"skills" : [
 			{
@@ -21,7 +33,7 @@
 			{
 				"level" : "basic",
 				"skill" : "offence"
-			},
+			}
 		],
 		"texts" : {
 			"name" : "弗利克",
@@ -29,11 +41,11 @@
 			"specialty" : {
 				"description" : "达到6级以后提高牧虫鹫或牧虫鹫王的攻击力与防御力。",
 				"tooltip" : "生物强化：牧虫鹫",
-				"name" : "牧虫鹫",
+				"name" : "牧虫鹫"
 			}
 		},
 		"specialty" : {
 			"creature" : "fs_hippogriff"
-		}		
+		}
 	}
 }

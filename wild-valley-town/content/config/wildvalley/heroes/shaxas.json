@@ -7,10 +7,22 @@
 			"specialtyLarge" : "wildvalley/heroes/shaxas/slarge.png",
 			"specialtySmall" : "wildvalley/heroes/shaxas/ssmall.png"
 		},
-                "army" : [
-			{ "creature" : "fs_pygmy", "max" : 24, "min" : 16 },
-			{ "creature" : "fs_pygmy", "max" : 24, "min" : 16 },
-			{ "creature" : "fs_pygmy", "max" : 24, "min" : 16 }
+		"army" : [
+			{
+				"creature" : "fs_pygmy",
+				"max" : 24,
+				"min" : 16
+			},
+			{
+				"creature" : "fs_pygmy",
+				"max" : 24,
+				"min" : 16
+			},
+			{
+				"creature" : "fs_pygmy",
+				"max" : 24,
+				"min" : 16
+			}
 		],
 		"skills" : [
 			{
@@ -20,7 +32,7 @@
 			{
 				"level" : "basic",
 				"skill" : "luck"
-			},
+			}
 		],
 		"texts" : {
 			"name" : "沙克斯",
@@ -28,11 +40,11 @@
 			"specialty" : {
 				"description" : "达到1级以后提高甲虫或金甲虫的攻击力与防御力。",
 				"tooltip" : "生物强化：甲虫",
-				"name" : "甲虫",
+				"name" : "甲虫"
 			}
 		},
 		"specialty" : {
 			"creature" : "fs_pygmy"
-		}		
+		}
 	}
 }

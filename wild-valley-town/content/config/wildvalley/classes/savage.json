@@ -8,9 +8,9 @@
 		},
 		"mapObject" : {
 			"templates" : {
-				"default" : { 
+				"default" : {
 					"animation" : "wildvalley/classes/hermit/adventure.def",
-					"editorAnimation" : "wildvalley/classes/hermit/adventure.def" 
+					"editorAnimation" : "wildvalley/classes/hermit/adventure.def"
 				}
 			}
 		},

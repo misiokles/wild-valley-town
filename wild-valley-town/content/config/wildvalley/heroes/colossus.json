@@ -8,10 +8,22 @@
 			"specialtyLarge" : "wildvalley/heroes/colossus/slarge.png",
 			"specialtySmall" : "wildvalley/heroes/colossus/ssmall.png"
 		},
-                "army" : [
-			{ "creature" : "fs_pygmy", "max" : 24, "min" : 16 },
-			{ "creature" : "fs_birdStalker", "max" : 8, "min" : 5 },
-			{ "creature" : "fs_stag",  "max" : 4, "min" : 3 }
+		"army" : [
+			{
+				"creature" : "fs_pygmy",
+				"max" : 24,
+				"min" : 16
+			},
+			{
+				"creature" : "fs_birdStalker",
+				"max" : 8,
+				"min" : 5
+			},
+			{
+				"creature" : "fs_stag",
+				"max" : 4,
+				"min" : 3
+			}
 		],
 		"skills" : [
 			{
@@ -21,7 +33,7 @@
 			{
 				"level" : "basic",
 				"skill" : "scouting"
-			},
+			}
 		],
 		"texts" : {
 			"name" : "克罗斯",
@@ -29,11 +41,11 @@
 			"specialty" : {
 				"description" : "达到5级以后提高古巨蛛或摄魂巨蛛的攻击力与防御力。",
 				"tooltip" : "生物强化：古巨蛛",
-				"name" : "古巨蛛",
+				"name" : "古巨蛛"
 			}
 		},
 		"specialty" : {
 			"creature" : "fs_giantSpider"
-		}		
+		}
 	}
 }

@@ -1,13 +1,27 @@
 {
 	"fs_danu" : {
 		"army" : [
-			{ "creature" : "fs_pygmy", "max" : 24, "min" : 16 },
-			{ "creature" : "fs_birdStalker", "max" : 8, "min" : 5 },
-			{ "creature" : "fs_stag",  "max" : 4, "min" : 3 }
+			{
+				"creature" : "fs_pygmy",
+				"max" : 24,
+				"min" : 16
+			},
+			{
+				"creature" : "fs_birdStalker",
+				"max" : 8,
+				"min" : 5
+			},
+			{
+				"creature" : "fs_stag",
+				"max" : 4,
+				"min" : 3
+			}
 		],
 		"class" : "runemaster",
 		"female" : true,
-		"spellbook" : [ "bless" ],
+		"spellbook" : [
+			"bless"
+		],
 		"images" : {
 			"large" : "wildvalley/heroes/danu/large.bmp",
 			"small" : "wildvalley/heroes/danu/small.bmp",
@@ -15,8 +29,14 @@
 			"specialtySmall" : "wildvalley/heroes/danu/ssmall.bmp"
 		},
 		"skills" : [
-			{ "level" : "basic", "skill" : "waterMagic" },
-			{ "level" : "basic", "skill" : "sorcery" }
+			{
+				"level" : "basic",
+				"skill" : "waterMagic"
+			},
+			{
+				"level" : "basic",
+				"skill" : "sorcery"
+			}
 		],
 		"specialty" : {
 			"secondary" : "sorcery"

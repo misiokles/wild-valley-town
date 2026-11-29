@@ -8,9 +8,9 @@
 		},
 		"mapObject" : {
 			"templates" : {
-				"default" : { 
+				"default" : {
 					"animation" : "wildvalley/classes/runemaster/adventure.def",
-					"editorAnimation" : "wildvalley/classes/runemaster/adventure.def" 
+					"editorAnimation" : "wildvalley/classes/runemaster/adventure.def"
 				}
 			}
 		},

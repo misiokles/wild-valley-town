@@ -6,14 +6,14 @@
 		},
 		"level" : 0,
 		"special" : true,
-		"faction" : "wildvalley", 
+		"faction" : "wildvalley",
 		"cost" : {
 			"gold" : 2000
 		},
 		"fightValue" : 130,
 		"aiValue" : 156,
 		"growth" : 1,
-        "attack" : 5,
+		"attack" : 5,
 		"defense" : 5,
 		"hitPoints" : 40,
 		"shots" : 24,
@@ -24,7 +24,7 @@
 		},
 		"doubleWide" : false,
 		"abilities" : {
-        		"shooter" : {
+			"shooter" : {
 				"type" : "SHOOTER"
 			},
 			"magicResistance" : {
@@ -48,9 +48,9 @@
 				"type" : "SPELLCASTER",
 				"subtype" : "protectEarth",
 				"val" : 3
-                        },
-                  "noMind" : {
-                   "type" : "MIND_IMMUNITY"
+			},
+			"noMind" : {
+				"type" : "MIND_IMMUNITY"
 			}
 		},
 		"hasDoubleWeek" : false,
@@ -59,17 +59,27 @@
 			"map" : "wildvalley/map/creatures/lv0map.def",
 			"iconSmall" : "wildvalley/iconsSmall/lv0s.png",
 			"iconLarge" : "wildvalley/iconsBig/lv0b.png",
-			"timeBetweenFidgets" : 1.00,
-			
+			"timeBetweenFidgets" : 1.0,
+
 			"animationTime" : {
-				"walk" : 1.40,
-				"idle" : 12.00,
-				"attack" : 1.00
+				"walk" : 1.4,
+				"idle" : 12.0,
+				"attack" : 1.0
 			},
 			"missile" : {
 				"projectile" : "wildvalley/projectiles/green.def",
 				"attackClimaxFrame" : 8,
-				"frameAngles" : [ 90, 72, 45, 27, 0, -27, -45, -72, -90 ],
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90
+				],
 				"offset" : {
 					"lowerX" : 0,
 					"lowerY" : 0,

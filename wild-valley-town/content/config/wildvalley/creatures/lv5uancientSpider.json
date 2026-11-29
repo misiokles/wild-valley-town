@@ -6,7 +6,7 @@
 		},
 		"level" : 5,
 		"special" : false,
-		"faction" : "wildvalley", 
+		"faction" : "wildvalley",
 		"cost" : {
 			"gold" : 475
 		},
@@ -29,10 +29,10 @@
 		},
 		"doubleWide" : true,
 		"abilities" : {
-			"fear" : { 
+			"fear" : {
 				"type" : "FEARFUL"
 			},
-			"predator" : { 
+			"predator" : {
 				"type" : "NO_MORALE"
 			},
 			"poison" : {
@@ -48,12 +48,12 @@
 			"map" : "wildvalley/map/creatures/lv5upmap.def",
 			"iconSmall" : "wildvalley/iconsSmall/lv5upsmall.png",
 			"iconLarge" : "wildvalley/iconsBig/lv5uplarge.png",
-			"timeBetweenFidgets" : 1.00,
-			
+			"timeBetweenFidgets" : 1.0,
+
 			"animationTime" : {
-				"walk" : 1.00,
-				"idle" : 15.00,
-				"attack" : 1.00
+				"walk" : 1.0,
+				"idle" : 15.0,
+				"attack" : 1.0
 			}
 		},
 		"sound" : {

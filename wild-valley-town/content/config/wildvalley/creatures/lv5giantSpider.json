@@ -9,7 +9,7 @@
 		],
 		"level" : 5,
 		"special" : false,
-		"faction" : "wildvalley", 
+		"faction" : "wildvalley",
 		"cost" : {
 			"gold" : 420
 		},
@@ -37,22 +37,22 @@
 				"addInfo" : 2,
 				"val" : 40
 			},
-			"predator" : { 
+			"predator" : {
 				"type" : "NO_MORALE"
 			}
 		},
 		"hasDoubleWeek" : false,
 		"graphics" : {
-            "animation" : "wildvalley/battle/creatures/lv5.def",
+			"animation" : "wildvalley/battle/creatures/lv5.def",
 			"map" : "wildvalley/map/creatures/lv5map.def",
 			"iconSmall" : "wildvalley/iconsSmall/lv5small.png",
 			"iconLarge" : "wildvalley/iconsBig/lv5large.png",
-			"timeBetweenFidgets" : 1.00,
-			
+			"timeBetweenFidgets" : 1.0,
+
 			"animationTime" : {
 				"walk" : 1.05,
-				"idle" : 13.00,
-				"attack" : 1.10
+				"idle" : 13.0,
+				"attack" : 1.1
 			}
 		},
 		"sound" : {

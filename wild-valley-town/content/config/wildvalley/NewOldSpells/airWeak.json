@@ -1,6 +1,6 @@
 {
 	"airWeak" : {
-		"type" : "ability", 
+		"type" : "ability",
 		"name" : "气系弱点",
 		"school" : {
 			"air" : true,
@@ -10,23 +10,29 @@
 		},
 		"level" : 1,
 		"power" : 10,
-		"defaultGainChance" : 0, 
+		"defaultGainChance" : 0,
 		"gainChance" : {
 			"castle" : 0,
 			"rampart" : 0,
 			"conflux" : 0
 		},
- 
- 
+
 		//forgetfulness animation
 		"animation" : {
-			"affect" : ["C07SPA1"],
-			"projectile" : [{"defName" : "C07SPA0"}]//???
+			"affect" : [
+				"C07SPA1"
+			],
+			"projectile" : [
+				{
+					"defName" : "C07SPA0"
+				}
+			] //???
 		},
- 
-		"flags" : {"negative" : true},
- 
- 
+
+		"flags" : {
+			"negative" : true
+		},
+
 		"graphics" : {
 			"iconEffect" : "wildvalley/spells/airWeak.bmp" //PLACE YOUR GRAPHIC HERE
 		},
@@ -38,10 +44,9 @@
 		"targetCondition" : {
 			"allOf" : {}
 		},
- 
+
 		"levels" : {
 			"base" : {
-		
 				"range" : "X",
 				"power" : 1,
 				"cost" : 0,
@@ -49,19 +54,18 @@
 					"smart" : true
 				},
 				"battleEffects" : {
-
 					"lifeEater" : {
-					"type" : "core:timed",
-					"cumulative" : true,
-					"bonus" : {
-					"lifeEffect" : {
-                        "type" : "SPELL_DAMAGE_REDUCTION",
-						"subtype" : "spellSchool.air",
-						"val" : -12, 
-                        "duration" : "PERMANENT"
+						"type" : "core:timed",
+						"cumulative" : true,
+						"bonus" : {
+							"lifeEffect" : {
+								"type" : "SPELL_DAMAGE_REDUCTION",
+								"subtype" : "spellSchool.air",
+								"val" : -12,
+								"duration" : "PERMANENT"
+							}
+						}
 					}
-				}
-			}
 				},
 				"description" : "额外受到+12%气系魔法伤害。"
 			},
@@ -71,5 +75,4 @@
 			"expert" : {}
 		}
 	}
- 
 }

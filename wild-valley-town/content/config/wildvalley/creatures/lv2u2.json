@@ -9,14 +9,14 @@
 		],
 		"level" : 2,
 		"special" : false,
-		"faction" : "wildvalley", 
+		"faction" : "wildvalley",
 		"cost" : {
 			"gold" : 190
 		},
 		"fightValue" : 210,
 		"aiValue" : 240,
 		"growth" : 9,
-		
+
 		"attack" : 7,
 		"defense" : 4,
 		"hitPoints" : 12,
@@ -60,10 +60,20 @@
 			"map" : "wildvalley/map/creatures/lv2upbmap.def",
 			"iconSmall" : "wildvalley/iconsSmall/lv2upbsmall.bmp",
 			"iconLarge" : "wildvalley/iconsBig/lv2upblarge.bmp",
-			"timeBetweenFidgets" : 0.80,
+			"timeBetweenFidgets" : 0.8,
 			"missile" : {
 				"attackClimaxFrame" : 5,
-				"frameAngles" : [ 90, 72, 45, 27, 0, -27, -45, -72, -90 ],
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90
+				],
 				"offset" : {
 					"lowerX" : 21,
 					"lowerY" : -50,
@@ -75,9 +85,9 @@
 				"projectile" : "wildvalley/projectiles/electricball.def"
 			},
 			"animationTime" : {
-				"walk" : 1.00,
-				"idle" : 11.00,
-				"attack" : 1.00
+				"walk" : 1.0,
+				"idle" : 11.0,
+				"attack" : 1.0
 			}
 		},
 		"sound" : {

@@ -8,11 +8,22 @@
 			"specialtyLarge" : "wildvalley/heroes/abok/slarge.png",
 			"specialtySmall" : "wildvalley/heroes/abok/ssmall.png"
 		},
-                "army" : [
-			{ "creature" : "fs_birdStalker", "max" : 8, "min" : 5 },
-			{ "creature" : "fs_birdStalker", "max" : 8, "min" : 5 },
-			{ "creature" : "fs_birdStalker", "max" : 7, "min" : 4 }
-			
+		"army" : [
+			{
+				"creature" : "fs_birdStalker",
+				"max" : 8,
+				"min" : 5
+			},
+			{
+				"creature" : "fs_birdStalker",
+				"max" : 8,
+				"min" : 5
+			},
+			{
+				"creature" : "fs_birdStalker",
+				"max" : 7,
+				"min" : 4
+			}
 		],
 		"skills" : [
 			{
@@ -22,7 +33,7 @@
 			{
 				"level" : "basic",
 				"skill" : "offence"
-			},
+			}
 		],
 		"texts" : {
 			"name" : "阿博克",
@@ -30,11 +41,11 @@
 			"specialty" : {
 				"description" : "达到2级以后提高荧光虫或电光虫的攻击力与防御力。",
 				"tooltip" : "生物强化：荧光虫",
-				"name" : "荧光虫",
+				"name" : "荧光虫"
 			}
 		},
 		"specialty" : {
 			"creature" : "fs_birdStalker"
-		}		
+		}
 	}
 }

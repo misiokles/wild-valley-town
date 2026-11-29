@@ -8,10 +8,22 @@
 			"specialtyLarge" : "wildvalley/heroes/olun/slarge.png",
 			"specialtySmall" : "wildvalley/heroes/olun/ssmall.png"
 		},
-                "army" : [
-			{ "creature" : "fs_pygmy", "max" : 24, "min" : 16 },
-			{ "creature" : "fs_birdStalker", "max" : 8, "min" : 5 },
-			{ "creature" : "fs_stag",  "max" : 4, "min" : 3 }
+		"army" : [
+			{
+				"creature" : "fs_pygmy",
+				"max" : 24,
+				"min" : 16
+			},
+			{
+				"creature" : "fs_birdStalker",
+				"max" : 8,
+				"min" : 5
+			},
+			{
+				"creature" : "fs_stag",
+				"max" : 4,
+				"min" : 3
+			}
 		],
 		"skills" : [
 			{
@@ -21,7 +33,7 @@
 			{
 				"level" : "basic",
 				"skill" : "archery"
-			},
+			}
 		],
 		"texts" : {
 			"name" : "奥伦",
@@ -29,14 +41,14 @@
 			"specialty" : {
 				"description" : "达到4级以后提高牧虫女巫或牧虫女巫医的攻击力与防御力。",
 				"tooltip" : "生物强化：牧虫女巫",
-				"name" : "牧虫女巫",
+				"name" : "牧虫女巫"
 			}
 		},
 		"spellbook" : [
-		       "viewEarth"
+			"viewEarth"
 		],
 		"specialty" : {
 			"creature" : "fs_priestess"
-		}		
+		}
 	}
 }

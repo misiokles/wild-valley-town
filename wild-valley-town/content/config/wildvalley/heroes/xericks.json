@@ -8,10 +8,22 @@
 			"specialtyLarge" : "wildvalley/heroes/xericks/slarge.png",
 			"specialtySmall" : "wildvalley/heroes/xericks/ssmall.png"
 		},
-                "army" : [
-			{ "creature" : "fs_pygmy", "max" : 24, "min" : 16 },
-			{ "creature" : "fs_stag",  "max" : 4, "min" : 3 },
-			{ "creature" : "fs_stag",  "max" : 3, "min" : 2 }
+		"army" : [
+			{
+				"creature" : "fs_pygmy",
+				"max" : 24,
+				"min" : 16
+			},
+			{
+				"creature" : "fs_stag",
+				"max" : 4,
+				"min" : 3
+			},
+			{
+				"creature" : "fs_stag",
+				"max" : 3,
+				"min" : 2
+			}
 		],
 		"skills" : [
 			{
@@ -21,7 +33,7 @@
 			{
 				"level" : "basic",
 				"skill" : "offence"
-			},
+			}
 		],
 		"texts" : {
 			"name" : "赛里克斯",
@@ -29,11 +41,11 @@
 			"specialty" : {
 				"description" : "达到3级以后提高地穴魔虫或地穴狂魔虫的攻击力与防御力。",
 				"tooltip" : "生物强化：地穴魔虫",
-				"name" : "地穴魔虫",
+				"name" : "地穴魔虫"
 			}
 		},
 		"specialty" : {
 			"creature" : "fs_stag"
-		}		
+		}
 	}
 }

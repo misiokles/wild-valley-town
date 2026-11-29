@@ -9,14 +9,14 @@
 		],
 		"level" : 2,
 		"special" : false,
-		"faction" : "wildvalley", 
+		"faction" : "wildvalley",
 		"cost" : {
 			"gold" : 190
 		},
 		"fightValue" : 210,
 		"aiValue" : 240,
 		"growth" : 9,
-		
+
 		"attack" : 7,
 		"defense" : 5,
 		"hitPoints" : 14,
@@ -62,12 +62,12 @@
 			"map" : "wildvalley/map/creatures/lv2upmap.def",
 			"iconSmall" : "wildvalley/iconsSmall/lv2upsmall.png",
 			"iconLarge" : "wildvalley/iconsBig/lv2uplarge.png",
-			"timeBetweenFidgets" : 0.80,
-			
+			"timeBetweenFidgets" : 0.8,
+
 			"animationTime" : {
-				"walk" : 1.00,
-				"idle" : 21.00,
-				"attack" : 1.30
+				"walk" : 1.0,
+				"idle" : 21.0,
+				"attack" : 1.3
 			}
 		},
 		"sound" : {

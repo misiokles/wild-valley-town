@@ -1,12 +1,11 @@
 {
-	"core:protectFire" : {	
+	"core:protectFire" : {
 		"counters" : {
 			"spell.fireWeakness" : true
 		}
 	},
 
 	"core:protectWater" : {
-		
 		"counters" : {
 			"spell.waterWeakness" : true
 		}

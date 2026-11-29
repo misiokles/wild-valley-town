@@ -1,599 +1,599 @@
 {
-    "wildvalley" : {
-        "town" : {
-            "buildings" : {
-                "mageGuild1" : {
-                    "cost" : {
-                        "gold" : 2000,
-                        "ore" : 5,
-                        "wood" : 5
-                    },
-                    "description" : "Visiting heroes may learn spells from the Mage Guild.",
-                    "name" : "Mage Guild Level 1"
-                },
-                "mageGuild2" : {
-                    "cost" : {
-                        "gold" : 1000,
-                        "ore" : 5,
-                        "wood" : 5,
-                        "crystal" : 4,
-                        "sulfur" : 4,
-                        "mercury" : 4,
-                        "gems" : 4
-                    },
-                    "description" : "Visiting heroes may learn spells from the Mage Guild.",
-                    "name" : "Mage Guild Level 2"
-                },
-                "mageGuild3" : {
-                    "cost" : {
-                        "gold" : 1000,
-                        "ore" : 5,
-                        "wood" : 5,
-                        "crystal" : 6,
-                        "sulfur" : 6,
-                        "mercury" : 6,
-                        "gems" : 6
-                    },
-                    "description" : "Visiting heroes may learn spells from the Mage Guild.",
-                    "name" : "Mage Guild Level 3"
-                },
-                "mageGuild4" : {
-                    "cost" : {
-                        "gold" : 1000,
-                        "ore" : 5,
-                        "wood" : 5,
-                        "crystal" : 8,
-                        "sulfur" : 8,
-                        "mercury" : 8,
-                        "gems" : 8
-                    },
-                    "description" : "Visiting heroes may learn spells from the Mage Guild.",
-                    "name" : "Mage Guild Level 4"
-                },
-                "tavern" : {
-                    "cost" : {
-                        "gold" : 500,
-                        "wood" : 5
-                    },
-                    "description" : "The Tavern increases morale of defending troops.",
-                    "name" : "Tavern"
-                },
-                "shipyard" : {
-                    "cost" : {
-                        "gold" : 2000,
-                        "ore" : 0,
-                        "wood" : 20,
-                        "crystal" : 0,
-                        "sulfur" : 0,
-                        "mercury" : 0,
-                        "gems" : 0
-                    },
-                    "description" : "The Shipyard allows you to purchase ships.",
-                    "name" : "Shipyard"
-                },
-                "fort" : {
-                    "cost" : {
-                        "gold" : 5000,
-                        "ore" : 20,
-                        "wood" : 20
-                    },
-                    "description" : "The Fort provides your town with defensive walls.",
-                    "name" : "Fort"
-                },
-                "citadel" : {
-                    "cost" : {
-                        "gold" : 2500,
-                        "ore" : 5
-                    },
-                    "description" : "The Citadel increases creature growth by 50% and strengthens town defenses.",
-                    "name" : "Citadel"
-                },
-                "castle" : {
-                    "cost" : {
-                        "gold" : 5000,
-                        "ore" : 10,
-                        "wood" : 10
-                    },
-                    "description" : "The Castle adds two arrow towers, fortifies the town, and doubles creature growth.",
-                    "name" : "Castle"
-                },
-                "villageHall" : {
-                    "description" : "The Village Hall allows construction of town structures and provides 500 gold per day.",
-                    "name" : "Village Hall"
-                },
-                "townHall" : {
-                    "description" : "The Town Hall allows construction of town structures and provides 1000 gold per day.",
-                    "name" : "Town Hall"
-                },
-                "cityHall" : {
-                    "cost" : {
-                        "gold" : 5000
-                    },
-                    "description" : "The City Hall allows construction of town structures and provides 2000 gold per day.",
-                    "name" : "City Hall"
-                },
-                "capitol" : {
-                    "cost" : {
-                        "gold" : 10000
-                    },
-                    "description" : "The Capitol provides 4000 gold per day.",
-                    "name" : "Capitol"
-                },
-                "marketplace" : {
-                    "cost" : {
-                        "gold" : 500,
-                        "wood" : 5
-                    },
-                    "description" : "The Marketplace allows resource trading; prices improve with additional Marketplaces).",
-                    "name" : "Marketplace"
-                },
-                "resourceSilo" : {
-                    "cost" : {
-                        "gold" : 5000,
-                        "ore" : 5
-                    },
-                    "description" : "The Resource Silo provides +1 Wood and +1 Ore per day.",
-                    "name" : "Resource Silo",
-                    "produce" : {
-                        "wood" : 1,
-                        "ore" : 1
-                    }
-                },
-                "blacksmith" : {
-                    "cost" : {
-                        "gold" : 1000,
-                        "wood" : 5
-                    },
-                    "description" : "The Blacksmith provides a First Aid Tent.",
-                    "name" : "Blacksmith",
-                    "warMachine" : "firstAidTent",
-                    "requires" : [
-                        "allOf",
-                        [
-                            "tavern"
-                        ]
-                    ]
-                },
-                "face" : {
-                    "cost" : {
-                        "gold" : 1000,
-                        "ore" : 5
-                    },
-                    "description" : "The Valley Statue increases Knowledge of visiting heroes by +1.",
-                    "id" : 17,
-                    "name" : "Valley Statue",
-                    "configuration" : {
-                        "visitMode" : "hero",
-                        "rewards" : [
-                            {
-                                "message" : "@core.genrltxt.581",
-                                "primary" : {
-                                    "knowledge" : 1
-                                }
-                            }
-                        ]
-                    },
-                    "requires" : [
-                        "allOf",
-                        [
-                            "fort"
-                        ]
-                    ]
-                },
-                "hordeLvl1" : {
-                    "cost" : {
-                        "gold" : 1000
-                    },
-                    "description" : "The Warming Bonfire increases weekly growth of Beetles by 8.",
-                    "id" : 18,
-                    "name" : "Warming Bonfire",
-                    "upgrades" : "dwellingLvl1"
-                },
-                "hordeUpLvl1" : {
-                    "cost" : {
-                        "gold" : 1000
-                    },
-                    "description" : "The Warming Bonfire increases weekly growth of Beetles by 8.",
-                    "id" : 19,
-                    "name" : "Warming Bonfire",
-                    "requires" : [
-                        "hordeLvl1"
-                    ],
-                    "upgrades" : "dwellingUpLvl1"
-                },
-                "ship" : {
-                    "name" : "Shipyard",
-                    "description" : "The Shipyard allows you to purchase ships.",
-                    "requires" : [
-                        "allOf",
-                        [
-                            "shipyard"
-                        ]
-                    ]
-                },
-                "vault" : {
-                    "cost" : {
-                        "gold" : 2500,
-                        "ore" : 5,
-                        "wood" : 5
-                    },
-                    "description" : "The Vault provides 500 gold per day.",
-                    "id" : 21,
-                    "name" : "Vault",
-                    "produce" : {
-                        "gold" : 500
-                    },
-                    "requires" : [
-                        "allOf",
-                        [
-                            "resourceSilo"
-                        ]
-                    ]
-                },
-                "special" : {
-                    "cost" : {
-                        "gold" : 500,
-                        "ore" : 5
-                    },
-                    "description" : "The Colossus increases Attack of defending hero by +2.",
-                    "id" : 22,
-                    "name" : "Colossus",
-                    "bonuses" : [
-                        {
-                            "type" : "PRIMARY_SKILL",
-                            "subtype" : "primarySkill.attack",
-                            "val" : 2
-                        }
-                    ],
-                    "requires" : [
-                        "allOf",
-                        [
-                            "fort"
-                        ]
-                    ]
-                },
-                "hordeLvl5" : {
-                    "cost" : {
-                        "gold" : 1500
-                    },
-                    "description" : "The Spider Shrine increases weekly growth of Ancient Spiders by 2.",
-                    "id" : 24,
-                    "name" : "Spider Shrine",
-                    "upgrades" : "dwellingLvl5"
-                },
-                "hordeUpLvl5" : {
-                    "cost" : {
-                        "gold" : 1500
-                    },
-                    "description" : "The Spider Shrine increases weekly growth of Wild Spiders by 2.",
-                    "id" : 25,
-                    "mode" : "auto",
-                    "name" : "Spider Shrine",
-                    "requires" : [
-                        "hordeLvl5"
-                    ],
-                    "upgrades" : "dwellingUpLvl5"
-                },
-                "grail" : {
-                    "description" : "The Sky Island increases weekly creature growth by 50%, provides 5000 gold per day, grants all heroes Expert Air Magic, and gives the defending hero +7 Spell Power and +7 Knowledge.",
-                    "name" : "Sky Island",
-                    "bonuses" : [
-                        {
-                            "type" : "PRIMARY_SKILL",
-                            "subtype" : "primarySkill.knowledge",
-                            "val" : 7
-                        },
-                        {
-                            "type" : "PRIMARY_SKILL",
-                            "subtype" : "primarySkill.spellpower",
-                            "val" : 7
-                        },
-                        {
-                            "type" : "MAGIC_SCHOOL_SKILL",
-                            "subtype" : "air",
-                            "val" : 3,
-                            "propagator" : "PLAYER"
-                        }
-                    ]
-                },
-                "dwellingLvl1" : {
-                    "cost" : {
-                        "gold" : 500,
-                        "wood" : 5,
-                        "ore" : 5
-                    },
-                    "description" : "Allows you to recruit Beetles.",
-                    "name" : "Greenhouse Hatchery",
-                    "requires" : [
-                        "fort"
-                    ]
-                },
-                "dwellingLvl2" : {
-                    "cost" : {
-                        "gold" : 1000,
-                        "ore" : 3,
-                        "wood" : 3
-                    },
-                    "description" : "Allows you to recruit Glowworms.",
-                    "name" : "Glowing Spring",
-                    "requires" : [
-                        "allOf",
-                        [
-                            "dwellingLvl1"
-                        ],
-                        [
-                            "fort"
-                        ]
-                    ]
-                },
-                "dwellingLvl3" : {
-                    "cost" : {
-                        "gold" : 1500,
-                        "ore" : 5,
-                        "wood" : 5
-                    },
-                    "description" : "Allows you to recruit Burrowers.",
-                    "name" : "Ancient Burrow",
-                    "requires" : [
-                        "allOf",
-                        [
-                            "dwellingLvl1"
-                        ],
-                        [
-                            "fort"
-                        ]
-                    ]
-                },
-                "dwellingLvl4" : {
-                    "cost" : {
-                        "gold" : 2000,
-                        "wood" : 10,
-                        "mercury" : 4
-                    },
-                    "description" : "Allows you to recruit Brood Priestesses.",
-                    "name" : "Witch Temple",
-                    "requires" : [
-                        "allOf",
-                        [
-                            "mageGuild1"
-                        ],
-                        [
-                            "fort"
-                        ]
-                    ]
-                },
-                "dwellingLvl5" : {
-                    "cost" : {
-                        "gold" : 2500,
-                        "ore" : 10,
-                        "gems" : 4
-                    },
-                    "description" : "Allows you to recruit Ancient Spiders.",
-                    "name" : "Ancient Spider Lair",
-                    "requires" : [
-                        "allOf",
-                        [
-                            "dwellingLvl2"
-                        ],
-                        [
-                            "dwellingLvl4"
-                        ]
-                    ]
-                },
-                "dwellingLvl6" : {
-                    "cost" : {
-                        "gold" : 4000,
-                        "wood" : 12,
-                        "crystal" : 4,
-                        "sulfur" : 4
-                    },
-                    "description" : "Allows you to recruit Ensnaring Dryads.",
-                    "name" : "Enchanted Forest",
-                    "requires" : [
-                        "allOf",
-                        [
-                            "dwellingLvl4"
-                        ],
-                        [
-                            "noneOf",
-                            [
-                                "dwellingAlternateLvl6"
-                            ]
-                        ]
-                    ]
-                },
-                "dwellingLvl7" : {
-                    "cost" : {
-                        "gold" : 15000,
-                        "wood" : 10,
-                        "ore" : 10,
-                        "crystal" : 6,
-                        "sulfur" : 6,
-                        "mercury" : 6,
-                        "gems" : 6
-                    },
-                    "description" : "Allows you to recruit Mantises.",
-                    "name" : "Temple of the Mantis God",
-                    "requires" : [
-                        "allOf",
-                        [
-                            "fort"
-                        ],
-                        [
-                            "dwellingLvl4"
-                        ],
-                        [
-                            "dwellingLvl5"
-                        ]
-                    ]
-                },
-                "dwellingUpLvl1" : {
-                    "cost" : {
-                        "gold" : 1000,
-                        "wood" : 5
-                    },
-                    "description" : "Allows you to recruit Beetles.",
-                    "name" : "Upgraded Greenhouse Hatchery",
-                    "upgrades" : "dwellingLvl1",
-                    "requires" : [
-                        "allOf",
-                        [
-                            "fort"
-                        ]
-                    ]
-                },
-                "dwellingUpLvl2" : {
-                    "cost" : {
-                        "gold" : 1000,
-                        "wood" : 5,
-                        "ore" : 5
-                    },
-                    "description" : "Allows you to recruit Thunderbugs.",
-                    "name" : "Upgraded Glowing Spring",
-                    "upgrades" : "dwellingLvl2"
-                },
-                "dwellingUpLvl3" : {
-                    "cost" : {
-                        "gold" : 1000,
-                        "ore" : 5
-                    },
-                    "description" : "Allows you to recruit Ravager Burrowers.",
-                    "name" : "Upgraded Ancient Burrow",
-                    "requires" : [
-                        "allOf",
-                        [
-                            "dwellingLvl4"
-                        ]
-                    ]
-                },
-                "dwellingUpLvl4" : {
-                    "cost" : {
-                        "gold" : 1500,
-                        "wood" : 5,
-                        "mercury" : 5
-                    },
-                    "description" : "Allows you to recruit Brood Priestesses.",
-                    "name" : "Upgraded Witch Temple",
-                    "upgrades" : "dwellingLvl4",
-                    "requires" : [
-                        "allOf",
-                        [
-                            "mageGuild2"
-                        ]
-                    ]
-                },
-                "dwellingUpLvl5" : {
-                    "cost" : {
-                        "gold" : 2000,
-                        "ore" : 5,
-                        "gems" : 5
-                    },
-                    "description" : "Allows you to recruit Soul Spiders.",
-                    "name" : "Upgraded Ancient Spider Lair",
-                    "upgrades" : "dwellingLvl5",
-                    "requires" : [
-                        "allOf",
-                        [
-                            "dwellingUpLvl4"
-                        ]
-                    ]
-                },
-                "dwellingUpLvl6" : {
-                    "cost" : {
-                        "gold" : 3000,
-                        "wood" : 15,
-                        "crystal" : 5,
-                        "sulfur" : 5
-                    },
-                    "description" : "Allows you to recruit Brood Dryads.",
-                    "name" : "Upgraded Enchanted Forest",
-                    "upgrades" : "dwellingLvl6",
-                    "requires" : [
-                        "allOf",
-                        [
-                            "dwellingUpLvl4"
-                        ]
-                    ]
-                },
-                "dwellingUpLvl7" : {
-                    "cost" : {
-                        "gold" : 18000,
-                        "ore" : 12,
-                        "wood" : 12,
-                        "crystal" : 7,
-                        "sulfur" : 7,
-                        "mercury" : 7,
-                        "gems" : 7
-                    },
-                    "description" : "Allows you to recruit Gilded Mantises.",
-                    "name" : "Upgraded Temple of the Mantis God",
-                    "upgrades" : "dwellingLvl7",
-                    "requires" : [
-                        "allOf",
-                        [
-                            "dwellingUpLvl4"
-                        ],
-                        [
-                            "mageGuild2"
-                        ]
-                    ]
-                },
-                "dwellingUpLvl2b" : {
-                    "cost" : {
-                        "gold" : 1000,
-                        "wood" : 5,
-                        "ore" : 5
-                    },
-                    "description" : "Allows you to recruit Thunderbugs Shock Bugs.",
-                    "name" : "Advanced Glowing Spring",
-                    "upgrades" : "dwellingUpLvl2",
-                    "id" : 45
-                },
-                "dwellingAlternateLvl6" : {
-                    "cost" : {
-                        "gold" : 4000,
-                        "ore" : 12,
-                        "crystal" : 4,
-                        "sulfur" : 4
-                    },
-                    "description" : "Allows you to recruit Brood Vultures.",
-                    "id" : 49,
-                    "name" : "Crag Vulture Nest",
-                    "requires" : [
-                        "allOf",
-                        [
-                            "blacksmith"
-                        ],
-                        [
-                            "dwellingLvl4"
-                        ],
-                        [
-                            "noneOf",
-                            [
-                                "dwellingLvl6"
-                            ]
-                        ]
-                    ]
-                },
-                "dwellingAlternateUpLvl6" : {
-                    "cost" : {
-                        "gold" : 3000,
-                        "ore" : 15,
-                        "crystal" : 5,
-                        "sulfur" : 5
-                    },
-                    "description" : "Allows you to recruit Brood Vultures.",
-                    "id" : 56,
-                    "name" : "Upgraded Crag Vulture Nest",
-                    "upgrades" : "dwellingAlternateLvl6",
-                    "requires" : [
-                        "allOf",
-                        [
-                            "dwellingUpLvl4"
-                        ]
-                    ]
-                }
-            }
-        }
-    }
+	"wildvalley" : {
+		"town" : {
+			"buildings" : {
+				"mageGuild1" : {
+					"cost" : {
+						"gold" : 2000,
+						"ore" : 5,
+						"wood" : 5
+					},
+					"description" : "Visiting heroes may learn spells from the Mage Guild.",
+					"name" : "Mage Guild Level 1"
+				},
+				"mageGuild2" : {
+					"cost" : {
+						"gold" : 1000,
+						"ore" : 5,
+						"wood" : 5,
+						"crystal" : 4,
+						"sulfur" : 4,
+						"mercury" : 4,
+						"gems" : 4
+					},
+					"description" : "Visiting heroes may learn spells from the Mage Guild.",
+					"name" : "Mage Guild Level 2"
+				},
+				"mageGuild3" : {
+					"cost" : {
+						"gold" : 1000,
+						"ore" : 5,
+						"wood" : 5,
+						"crystal" : 6,
+						"sulfur" : 6,
+						"mercury" : 6,
+						"gems" : 6
+					},
+					"description" : "Visiting heroes may learn spells from the Mage Guild.",
+					"name" : "Mage Guild Level 3"
+				},
+				"mageGuild4" : {
+					"cost" : {
+						"gold" : 1000,
+						"ore" : 5,
+						"wood" : 5,
+						"crystal" : 8,
+						"sulfur" : 8,
+						"mercury" : 8,
+						"gems" : 8
+					},
+					"description" : "Visiting heroes may learn spells from the Mage Guild.",
+					"name" : "Mage Guild Level 4"
+				},
+				"tavern" : {
+					"cost" : {
+						"gold" : 500,
+						"wood" : 5
+					},
+					"description" : "The Tavern increases morale of defending troops.",
+					"name" : "Tavern"
+				},
+				"shipyard" : {
+					"cost" : {
+						"gold" : 2000,
+						"ore" : 0,
+						"wood" : 20,
+						"crystal" : 0,
+						"sulfur" : 0,
+						"mercury" : 0,
+						"gems" : 0
+					},
+					"description" : "The Shipyard allows you to purchase ships.",
+					"name" : "Shipyard"
+				},
+				"fort" : {
+					"cost" : {
+						"gold" : 5000,
+						"ore" : 20,
+						"wood" : 20
+					},
+					"description" : "The Fort provides your town with defensive walls.",
+					"name" : "Fort"
+				},
+				"citadel" : {
+					"cost" : {
+						"gold" : 2500,
+						"ore" : 5
+					},
+					"description" : "The Citadel increases creature growth by 50% and strengthens town defenses.",
+					"name" : "Citadel"
+				},
+				"castle" : {
+					"cost" : {
+						"gold" : 5000,
+						"ore" : 10,
+						"wood" : 10
+					},
+					"description" : "The Castle adds two arrow towers, fortifies the town, and doubles creature growth.",
+					"name" : "Castle"
+				},
+				"villageHall" : {
+					"description" : "The Village Hall allows construction of town structures and provides 500 gold per day.",
+					"name" : "Village Hall"
+				},
+				"townHall" : {
+					"description" : "The Town Hall allows construction of town structures and provides 1000 gold per day.",
+					"name" : "Town Hall"
+				},
+				"cityHall" : {
+					"cost" : {
+						"gold" : 5000
+					},
+					"description" : "The City Hall allows construction of town structures and provides 2000 gold per day.",
+					"name" : "City Hall"
+				},
+				"capitol" : {
+					"cost" : {
+						"gold" : 10000
+					},
+					"description" : "The Capitol provides 4000 gold per day.",
+					"name" : "Capitol"
+				},
+				"marketplace" : {
+					"cost" : {
+						"gold" : 500,
+						"wood" : 5
+					},
+					"description" : "The Marketplace allows resource trading; prices improve with additional Marketplaces).",
+					"name" : "Marketplace"
+				},
+				"resourceSilo" : {
+					"cost" : {
+						"gold" : 5000,
+						"ore" : 5
+					},
+					"description" : "The Resource Silo provides +1 Wood and +1 Ore per day.",
+					"name" : "Resource Silo",
+					"produce" : {
+						"wood" : 1,
+						"ore" : 1
+					}
+				},
+				"blacksmith" : {
+					"cost" : {
+						"gold" : 1000,
+						"wood" : 5
+					},
+					"description" : "The Blacksmith provides a First Aid Tent.",
+					"name" : "Blacksmith",
+					"warMachine" : "firstAidTent",
+					"requires" : [
+						"allOf",
+						[
+							"tavern"
+						]
+					]
+				},
+				"face" : {
+					"cost" : {
+						"gold" : 1000,
+						"ore" : 5
+					},
+					"description" : "The Valley Statue increases Knowledge of visiting heroes by +1.",
+					"id" : 17,
+					"name" : "Valley Statue",
+					"configuration" : {
+						"visitMode" : "hero",
+						"rewards" : [
+							{
+								"message" : "@core.genrltxt.581",
+								"primary" : {
+									"knowledge" : 1
+								}
+							}
+						]
+					},
+					"requires" : [
+						"allOf",
+						[
+							"fort"
+						]
+					]
+				},
+				"hordeLvl1" : {
+					"cost" : {
+						"gold" : 1000
+					},
+					"description" : "The Warming Bonfire increases weekly growth of Beetles by 8.",
+					"id" : 18,
+					"name" : "Warming Bonfire",
+					"upgrades" : "dwellingLvl1"
+				},
+				"hordeUpLvl1" : {
+					"cost" : {
+						"gold" : 1000
+					},
+					"description" : "The Warming Bonfire increases weekly growth of Beetles by 8.",
+					"id" : 19,
+					"name" : "Warming Bonfire",
+					"requires" : [
+						"hordeLvl1"
+					],
+					"upgrades" : "dwellingUpLvl1"
+				},
+				"ship" : {
+					"name" : "Shipyard",
+					"description" : "The Shipyard allows you to purchase ships.",
+					"requires" : [
+						"allOf",
+						[
+							"shipyard"
+						]
+					]
+				},
+				"vault" : {
+					"cost" : {
+						"gold" : 2500,
+						"ore" : 5,
+						"wood" : 5
+					},
+					"description" : "The Vault provides 500 gold per day.",
+					"id" : 21,
+					"name" : "Vault",
+					"produce" : {
+						"gold" : 500
+					},
+					"requires" : [
+						"allOf",
+						[
+							"resourceSilo"
+						]
+					]
+				},
+				"special" : {
+					"cost" : {
+						"gold" : 500,
+						"ore" : 5
+					},
+					"description" : "The Colossus increases Attack of defending hero by +2.",
+					"id" : 22,
+					"name" : "Colossus",
+					"bonuses" : [
+						{
+							"type" : "PRIMARY_SKILL",
+							"subtype" : "primarySkill.attack",
+							"val" : 2
+						}
+					],
+					"requires" : [
+						"allOf",
+						[
+							"fort"
+						]
+					]
+				},
+				"hordeLvl5" : {
+					"cost" : {
+						"gold" : 1500
+					},
+					"description" : "The Spider Shrine increases weekly growth of Ancient Spiders by 2.",
+					"id" : 24,
+					"name" : "Spider Shrine",
+					"upgrades" : "dwellingLvl5"
+				},
+				"hordeUpLvl5" : {
+					"cost" : {
+						"gold" : 1500
+					},
+					"description" : "The Spider Shrine increases weekly growth of Wild Spiders by 2.",
+					"id" : 25,
+					"mode" : "auto",
+					"name" : "Spider Shrine",
+					"requires" : [
+						"hordeLvl5"
+					],
+					"upgrades" : "dwellingUpLvl5"
+				},
+				"grail" : {
+					"description" : "The Sky Island increases weekly creature growth by 50%, provides 5000 gold per day, grants all heroes Expert Air Magic, and gives the defending hero +7 Spell Power and +7 Knowledge.",
+					"name" : "Sky Island",
+					"bonuses" : [
+						{
+							"type" : "PRIMARY_SKILL",
+							"subtype" : "primarySkill.knowledge",
+							"val" : 7
+						},
+						{
+							"type" : "PRIMARY_SKILL",
+							"subtype" : "primarySkill.spellpower",
+							"val" : 7
+						},
+						{
+							"type" : "MAGIC_SCHOOL_SKILL",
+							"subtype" : "air",
+							"val" : 3,
+							"propagator" : "PLAYER"
+						}
+					]
+				},
+				"dwellingLvl1" : {
+					"cost" : {
+						"gold" : 500,
+						"wood" : 5,
+						"ore" : 5
+					},
+					"description" : "Allows you to recruit Beetles.",
+					"name" : "Greenhouse Hatchery",
+					"requires" : [
+						"fort"
+					]
+				},
+				"dwellingLvl2" : {
+					"cost" : {
+						"gold" : 1000,
+						"ore" : 3,
+						"wood" : 3
+					},
+					"description" : "Allows you to recruit Glowworms.",
+					"name" : "Glowing Spring",
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl1"
+						],
+						[
+							"fort"
+						]
+					]
+				},
+				"dwellingLvl3" : {
+					"cost" : {
+						"gold" : 1500,
+						"ore" : 5,
+						"wood" : 5
+					},
+					"description" : "Allows you to recruit Burrowers.",
+					"name" : "Ancient Burrow",
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl1"
+						],
+						[
+							"fort"
+						]
+					]
+				},
+				"dwellingLvl4" : {
+					"cost" : {
+						"gold" : 2000,
+						"wood" : 10,
+						"mercury" : 4
+					},
+					"description" : "Allows you to recruit Brood Priestesses.",
+					"name" : "Witch Temple",
+					"requires" : [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"fort"
+						]
+					]
+				},
+				"dwellingLvl5" : {
+					"cost" : {
+						"gold" : 2500,
+						"ore" : 10,
+						"gems" : 4
+					},
+					"description" : "Allows you to recruit Ancient Spiders.",
+					"name" : "Ancient Spider Lair",
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl2"
+						],
+						[
+							"dwellingLvl4"
+						]
+					]
+				},
+				"dwellingLvl6" : {
+					"cost" : {
+						"gold" : 4000,
+						"wood" : 12,
+						"crystal" : 4,
+						"sulfur" : 4
+					},
+					"description" : "Allows you to recruit Ensnaring Dryads.",
+					"name" : "Enchanted Forest",
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl4"
+						],
+						[
+							"noneOf",
+							[
+								"dwellingAlternateLvl6"
+							]
+						]
+					]
+				},
+				"dwellingLvl7" : {
+					"cost" : {
+						"gold" : 15000,
+						"wood" : 10,
+						"ore" : 10,
+						"crystal" : 6,
+						"sulfur" : 6,
+						"mercury" : 6,
+						"gems" : 6
+					},
+					"description" : "Allows you to recruit Mantises.",
+					"name" : "Temple of the Mantis God",
+					"requires" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"dwellingLvl4"
+						],
+						[
+							"dwellingLvl5"
+						]
+					]
+				},
+				"dwellingUpLvl1" : {
+					"cost" : {
+						"gold" : 1000,
+						"wood" : 5
+					},
+					"description" : "Allows you to recruit Beetles.",
+					"name" : "Upgraded Greenhouse Hatchery",
+					"upgrades" : "dwellingLvl1",
+					"requires" : [
+						"allOf",
+						[
+							"fort"
+						]
+					]
+				},
+				"dwellingUpLvl2" : {
+					"cost" : {
+						"gold" : 1000,
+						"wood" : 5,
+						"ore" : 5
+					},
+					"description" : "Allows you to recruit Thunderbugs.",
+					"name" : "Upgraded Glowing Spring",
+					"upgrades" : "dwellingLvl2"
+				},
+				"dwellingUpLvl3" : {
+					"cost" : {
+						"gold" : 1000,
+						"ore" : 5
+					},
+					"description" : "Allows you to recruit Ravager Burrowers.",
+					"name" : "Upgraded Ancient Burrow",
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl4"
+						]
+					]
+				},
+				"dwellingUpLvl4" : {
+					"cost" : {
+						"gold" : 1500,
+						"wood" : 5,
+						"mercury" : 5
+					},
+					"description" : "Allows you to recruit Brood Priestesses.",
+					"name" : "Upgraded Witch Temple",
+					"upgrades" : "dwellingLvl4",
+					"requires" : [
+						"allOf",
+						[
+							"mageGuild2"
+						]
+					]
+				},
+				"dwellingUpLvl5" : {
+					"cost" : {
+						"gold" : 2000,
+						"ore" : 5,
+						"gems" : 5
+					},
+					"description" : "Allows you to recruit Soul Spiders.",
+					"name" : "Upgraded Ancient Spider Lair",
+					"upgrades" : "dwellingLvl5",
+					"requires" : [
+						"allOf",
+						[
+							"dwellingUpLvl4"
+						]
+					]
+				},
+				"dwellingUpLvl6" : {
+					"cost" : {
+						"gold" : 3000,
+						"wood" : 15,
+						"crystal" : 5,
+						"sulfur" : 5
+					},
+					"description" : "Allows you to recruit Brood Dryads.",
+					"name" : "Upgraded Enchanted Forest",
+					"upgrades" : "dwellingLvl6",
+					"requires" : [
+						"allOf",
+						[
+							"dwellingUpLvl4"
+						]
+					]
+				},
+				"dwellingUpLvl7" : {
+					"cost" : {
+						"gold" : 18000,
+						"ore" : 12,
+						"wood" : 12,
+						"crystal" : 7,
+						"sulfur" : 7,
+						"mercury" : 7,
+						"gems" : 7
+					},
+					"description" : "Allows you to recruit Gilded Mantises.",
+					"name" : "Upgraded Temple of the Mantis God",
+					"upgrades" : "dwellingLvl7",
+					"requires" : [
+						"allOf",
+						[
+							"dwellingUpLvl4"
+						],
+						[
+							"mageGuild2"
+						]
+					]
+				},
+				"dwellingUpLvl2b" : {
+					"cost" : {
+						"gold" : 1000,
+						"wood" : 5,
+						"ore" : 5
+					},
+					"description" : "Allows you to recruit Thunderbugs Shock Bugs.",
+					"name" : "Advanced Glowing Spring",
+					"upgrades" : "dwellingUpLvl2",
+					"id" : 45
+				},
+				"dwellingAlternateLvl6" : {
+					"cost" : {
+						"gold" : 4000,
+						"ore" : 12,
+						"crystal" : 4,
+						"sulfur" : 4
+					},
+					"description" : "Allows you to recruit Brood Vultures.",
+					"id" : 49,
+					"name" : "Crag Vulture Nest",
+					"requires" : [
+						"allOf",
+						[
+							"blacksmith"
+						],
+						[
+							"dwellingLvl4"
+						],
+						[
+							"noneOf",
+							[
+								"dwellingLvl6"
+							]
+						]
+					]
+				},
+				"dwellingAlternateUpLvl6" : {
+					"cost" : {
+						"gold" : 3000,
+						"ore" : 15,
+						"crystal" : 5,
+						"sulfur" : 5
+					},
+					"description" : "Allows you to recruit Brood Vultures.",
+					"id" : 56,
+					"name" : "Upgraded Crag Vulture Nest",
+					"upgrades" : "dwellingAlternateLvl6",
+					"requires" : [
+						"allOf",
+						[
+							"dwellingUpLvl4"
+						]
+					]
+				}
+			}
+		}
+	}
 }
