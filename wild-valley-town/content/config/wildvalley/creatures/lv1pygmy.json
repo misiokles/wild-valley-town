@@ -9,7 +9,7 @@
 		],
 		"level" : 1,
 		"special" : false,
-		"faction" : "wildvalley",
+		"faction" : "wildvalley", 
 		"cost" : {
 			"gold" : 40
 		},
@@ -19,7 +19,7 @@
 		"attack" : 2,
 		"defense" : 4,
 		"hitPoints" : 5,
-		"horde" : 8,
+        "horde" : 8,
 		"speed" : 6,
 		"damage" : {
 			"min" : 1,
@@ -31,10 +31,10 @@
 		},
 		"doubleWide" : false,
 		"abilities" : {
-			"selfluck" : {
+            "selfluck" : { 
 				"type" : "LUCK",
-				"val" : 1,
-				"valueType" : "INDEPENDENT_MAX"
+	            "val" : 1,
+	            "valueType" : "AT_LEAST"
 			},
 			"canFly" : {
 				"type" : "FLYING"
@@ -51,12 +51,12 @@
 			"map" : "wildvalley/map/creatures/lv1map.def",
 			"iconSmall" : "wildvalley/iconsSmall/lv1small.png",
 			"iconLarge" : "wildvalley/iconsBig/lv1large.png",
-			"timeBetweenFidgets" : 1.0,
-
+			"timeBetweenFidgets" : 1.00,
+			
 			"animationTime" : {
-				"walk" : 1.0,
-				"idle" : 10.0,
-				"attack" : 1.0
+				"walk" : 1.00,
+				"idle" : 10.00,
+				"attack" : 1.00
 			}
 		},
 		"sound" : {

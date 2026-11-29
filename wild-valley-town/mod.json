@@ -3,10 +3,15 @@
 	"description" : "Wild Valley",
 	"author" : "红枫居士",
 	"contact" : "http://vcmi.eu/",
-	"version" : "0.7.0",
+	"version" : "0.7.1",
 	"language" : "chinese",
 	"modType" : "Town",
 	"changelog" : {
+		"0.7.1" : [
+			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST.",
+			"Migrated Summon Guardians to COMBAT_EVENT_TRIGGER definitions.",
+			"Migrated the no-retreat bonus to BATTLE_CAN_FLEE."
+		],
 		"0.7.0" : [
 			"English translation"
 		],
@@ -19,7 +24,7 @@
 	},
 	"compatibility" : {
 		"min" : "1.7.0"
-	},
+	},	
 	"chinese" : {
 		"name" : "荒谷",
 		"description" : "新城镇荒谷"
@@ -28,20 +33,20 @@
 		"name" : "Wild Valley town",
 		"description" : "Wild Valley town",
 		"author" : "Frodonh",
-		"translations" : [
+		"translations": [
 			"config/wildvalley/english.json"
 		]
 	},
-	"factions" : [
+    "factions" : [
 		"config/wildvalley/town/buildings.json",
 		"config/wildvalley/town/faction.json",
 		"config/wildvalley/town/siege.json",
 		"config/wildvalley/town/spells.json",
 		"config/wildvalley/town/structures.json",
 		"config/wildvalley/town/puzzle.json"
-	],
-	"creatures" : [
-		"config/wildvalley/creatures/lv1pygmy.json",
+        ],
+	"creatures" : [		
+        "config/wildvalley/creatures/lv1pygmy.json",
 		"config/wildvalley/creatures/lv1upygmyWarrior.json",
 		"config/wildvalley/creatures/lv2birdStalker.json",
 		"config/wildvalley/creatures/lv2uskyHunter.json",
@@ -51,7 +56,7 @@
 		"config/wildvalley/creatures/lv4priestess.json",
 		"config/wildvalley/creatures/lv4uhighPriestess.json",
 		"config/wildvalley/creatures/lv5giantSpider.json",
-		"config/wildvalley/creatures/lv5uancientSpider.json",
+		"config/wildvalley/creatures/lv5uancientSpider.json",		
 		"config/wildvalley/creatures/lv6Giant.json",
 		"config/wildvalley/creatures/lv6umountainGian.json",
 		"config/wildvalley/creatures/lv6bhippogriff.json",
@@ -62,6 +67,7 @@
 		"config/wildvalley/creatures/stack_exp.json"
 	],
 	"heroClasses" : [
+
 		"config/wildvalley/classes/runemaster.json",
 		"config/wildvalley/classes/savage.json"
 	],
@@ -98,7 +104,7 @@
 		"config/wildvalley/NewOldSpells/counterProtectX.json",
 		"config/wildvalley/NewOldSpells/lightningForce.json"
 	],
-	"objects" : [
+	"objects" : [ 
 		"config/wildvalley/dwellings"
 	]
 }
