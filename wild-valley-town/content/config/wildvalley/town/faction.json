@@ -4,7 +4,9 @@
 		"description" : "{Wild Valley}\nAlignment: Neutral, Lawful\nNative Terrain: Grassland\nLocation: Entagre Continent – Southern mountain valleys of Erathia\nFormed under the guidance of a young fallen noble, the Wild Valley faction gathered war-weary soldiers, homeless women and children, peace-loving craftsmen, and freed High Elves. During its founding, the people of Wild Valley discovered a way to tame insect creatures within the desolate valleys, granting them the means to defend themselves in times of war.",
 		"alignment" : "neutral",
 		"boat" : "boatFortress",
-		"nativeTerrain" : [ "grass" ],
+		"nativeTerrain" : [
+			"grass"
+		],
 		"creatureBackground" : {
 			"120px" : "wildvalley/creaturebg120px",
 			"130px" : "wildvalley/creaturebg130px"

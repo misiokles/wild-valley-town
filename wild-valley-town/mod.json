@@ -7,7 +7,13 @@
 	"language" : "chinese",
 	"modType" : "Town",
 	"changelog" : {
-		"0.7.2" : ["VCMI 1.8 compatibility and archival configuration cleanup.", "Migrated deprecated combat triggers to Battle Events.", "Migrated spell specialty scaling.", "Updated native terrain configuration.", "Updated legacy spell effect definitions."],
+		"0.7.2" : [
+			"VCMI 1.8 compatibility and archival configuration cleanup.",
+			"Migrated deprecated combat triggers to Battle Events.",
+			"Migrated spell specialty scaling.",
+			"Updated native terrain configuration.",
+			"Updated legacy spell effect definitions."
+		],
 		"0.7.1" : [
 			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST.",
 			"Migrated Summon Guardians to COMBAT_EVENT_TRIGGER definitions.",
