@@ -14,7 +14,7 @@
 		"gainChance" : {},
 
 		"flags" : {
-			"offensive" : true,
+
 			"damage" : true,
 			"negative" : true
 		},
@@ -54,16 +54,22 @@
 
 				"cost" : 14,
 				"power" : 10,
-				"effects" : {
-					"notActive" : {
-						"val" : 0,
-						"type" : "NOT_ACTIVE",
-						"subtype" : "spell.paralyze",
-						"duration" : [
-							"N_TURNS"
-						],
-						"turns" : 1
-					}
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"notActive" : {
+								"val" : 0,
+								"type" : "NOT_ACTIVE",
+								"subtype" : "spell.paralyze",
+								"duration" : [
+									"N_TURNS"
+								],
+								"turns" : 1
+							}
+						}
+					},
+					"directDamage" : { "type" : "core:damage" }
 				}
 			},
 			"basic" : {
@@ -72,16 +78,22 @@
 				"cost" : 11,
 				"power" : 10,
 
-				"effects" : {
-					"notActive" : {
-						"val" : 0,
-						"type" : "NOT_ACTIVE",
-						"subtype" : "spell.paralyze",
-						"duration" : [
-							"N_TURNS"
-						],
-						"turns" : 1
-					}
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"notActive" : {
+								"val" : 0,
+								"type" : "NOT_ACTIVE",
+								"subtype" : "spell.paralyze",
+								"duration" : [
+									"N_TURNS"
+								],
+								"turns" : 1
+							}
+						}
+					},
+					"directDamage" : { "type" : "core:damage" }
 				}
 			},
 			"advanced" : {
@@ -90,16 +102,22 @@
 				"cost" : 11,
 				"power" : 20,
 
-				"effects" : {
-					"notActive" : {
-						"val" : 0,
-						"type" : "NOT_ACTIVE",
-						"subtype" : "spell.paralyze",
-						"duration" : [
-							"N_TURNS"
-						],
-						"turns" : 2
-					}
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"notActive" : {
+								"val" : 0,
+								"type" : "NOT_ACTIVE",
+								"subtype" : "spell.paralyze",
+								"duration" : [
+									"N_TURNS"
+								],
+								"turns" : 2
+							}
+						}
+					},
+					"directDamage" : { "type" : "core:damage" }
 				}
 			},
 			"expert" : {
@@ -108,16 +126,22 @@
 				"cost" : 11,
 				"power" : 50,
 
-				"effects" : {
-					"notActive" : {
-						"val" : 0,
-						"type" : "NOT_ACTIVE",
-						"subtype" : "spell.paralyze",
-						"duration" : [
-							"N_TURNS"
-						],
-						"turns" : 2
-					}
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"notActive" : {
+								"val" : 0,
+								"type" : "NOT_ACTIVE",
+								"subtype" : "spell.paralyze",
+								"duration" : [
+									"N_TURNS"
+								],
+								"turns" : 2
+							}
+						}
+					},
+					"directDamage" : { "type" : "core:damage" }
 				}
 			}
 		}

@@ -70,7 +70,7 @@
 				"val" : 2
 			},
 			"summonGuardians" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "summonGuardians",
 				"val" : 20,
 				"addInfo" : {
